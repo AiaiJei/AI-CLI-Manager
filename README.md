@@ -1,78 +1,50 @@
 # AI CLI Manager Desktop
 
-> 面向 AI Coding CLI 的轻量级桌面客户端与项目上下文管理平台。
+A frontend-only desktop management prototype for external AI coding CLIs. This is a configuration console, not a chat client or IDE. Demo states are local UI fixtures; the app does not launch CLI processes, scan files, call APIs, or transmit credentials.
 
-**项目状态：规划阶段（尚未发布）** · **目标平台：Windows 优先**
+## Requirements
 
-AI CLI Manager Desktop 计划将现有 AI Coding CLI 封装为统一的桌面工作流，集中管理模型与项目配置、会话、工具和项目上下文。目标是减少 CLI 配置成本，让 AI 在跨会话开发中持续获得可追溯的项目知识，同时控制本地资源占用。
+- Node.js 20.19+ or 22.12+
+- npm 10+
+- Rust stable with the MSVC target and Microsoft C++ Build Tools (Windows)
+- Microsoft Edge WebView2 Runtime (already included with supported Windows 10/11 installs)
 
-> 当前仓库处于产品与技术方案阶段。功能、技术栈及版本计划仍可能调整；目前没有可运行程序、安装包或构建命令。
+## Quick start — Desktop
 
-## 目标
-
-- 复用现有 CLI 作为代码执行引擎，不重复实现完整 IDE。
-- 为不同 CLI 提供清晰的适配边界，不假定它们共享相同协议或能力。
-- 按需索引项目文件，并在任务中检索相关代码与知识。
-- 让上下文来源可见、可审查，区分确认事实与模型建议。
-- 默认在本地保存项目索引，安全管理凭据和外部服务访问。
-
-## 规划功能
-
-| 模块 | 规划能力 |
-| --- | --- |
-| CLI 适配 | 启动与停止、流式输出、任务取消、能力探测 |
-| 模型配置 | 自定义 API、模型列表、连接测试、推理参数、备用模型 |
-| 项目管理 | 工作目录、独立配置、环境变量、Git 状态 |
-| 项目索引 | 文件扫描、符号提取、增量更新、关键词检索，可选语义检索 |
-| 项目知识库 | 架构说明、开发规范、技术决策、业务规则、任务交接 |
-| 上下文管理 | 按任务检索、Token 预算、上下文来源追踪 |
-| 工具管理 | Skills、MCP、Hooks、Extensions（视 CLI 能力而定） |
-| 会话管理 | 历史记录、任务恢复、执行日志、变更审查 |
-| 运行监控 | 内存、CPU、Token 与费用（仅限引擎可提供的数据） |
-
-## 技术方案（待验证）
-
-当前建议方案为 Tauri 2、React、TypeScript、Rust 和 SQLite（FTS5）。Rust 计划负责本地进程、文件系统和索引调度；Tree-sitter 可用于支持语言的符号提取。向量检索作为可选能力，不作为应用启动依赖。
-
-CLI 优先使用经过验证的结构化接口；若引擎没有稳定 RPC 或 SDK，则评估子进程或 PTY 适配。最终技术栈及接口选择尚未确定。
-
-```mermaid
-flowchart TD
-    UI[桌面界面] --> Core[应用核心]
-    Core --> Adapter[CLI 适配层]
-    Adapter --> CLI[OMP / Pi / 其他 CLI]
-    Core --> Context[上下文管理]
-    Context --> Index[项目索引]
-    Context --> KB[项目知识库]
-    Index --> DB[(SQLite)]
-    KB --> DB
-    Core --> Config[配置与凭据存储]
+```bash
+npm install
+npm run desktop:dev
 ```
 
-## 计划路线
+This opens the frameless Tauri desktop window and starts Vite for hot reload. The app uses a custom draggable titlebar and native window controls, a fixed sidebar, and a global 85% UI scale. The UI remains a frontend-only prototype: it does not invoke CLI processes, make API requests, or access project files.
 
-| 版本 | 计划范围 |
-| --- | --- |
-| V0.1 | 桌面应用骨架、OMP 适配验证、API 与模型配置、基础会话 |
-| V0.2 | Skills / MCP 等工具管理、项目独立配置 |
-| V0.3 | 项目索引、增量更新、关键词与符号检索 |
-| V0.4 | 项目知识库、上下文注入、来源追踪 |
-| V0.5 | 模型路由、会话恢复、资源与费用监控 |
-| V1.0 | 稳定的多引擎桌面客户端、安装包与升级机制 |
+## Scripts
 
-以上均为规划，并非已交付功能。优先验证 OMP 接入和项目上下文闭环，再评估其他 CLI；模型路由仅在引擎能力允许时实现。
+```bash
+npm run dev           # Browser-only Vite development server
+npm run build         # TypeScript check and production Vite build
+npm run desktop:dev   # Run the Tauri desktop app with Vite hot reload
+npm run desktop:build # Build the Windows desktop app and NSIS installer
+npm run preview       # Preview the web build locally
+```
 
-## 安全与性能原则
+The Windows NSIS installer is written under `src-tauri/target/release/bundle/nsis/`.
 
-- API Key 使用操作系统凭据存储，不写入项目仓库或日志。
-- 默认在本地保存索引；使用外部 Embedding 服务前应明确授权。
-- 默认排除依赖目录、构建产物、二进制文件和敏感配置，并遵守 `.gitignore` 与用户排除规则。
-- 索引支持暂停、重建、清除及状态查看；后台任务按需运行并限流。
-- 危险命令、敏感文件访问和向外部服务发送数据应遵循明确的权限策略。
-- 性能目标需通过真实测量确认。初步目标为：不含外部 CLI、模型及项目服务时，空闲桌面进程树低于 300 MB；此数值尚未验证。
+## Prototype pages
 
-## 当前状态与贡献
+- Workspaces — workspace list and local create interaction
+- Engines — OMP-first inventory with clearly marked demo states
+- Models — provider settings, local API-key visibility, model add/default/remove and mapping controls
+- Projects — project list and local add dialog
+- Extensions — Skills, MCP Servers, Hooks and Extensions categories
+- Index & Knowledge — sample index status, knowledge search and local preferences
+- Monitor — mock resource summaries and filterable sample logs
+- Settings — local appearance and preference controls
 
-本项目尚处于方案阶段，尚未提供可运行代码、安装说明、测试或发布流程。待 CLI 接口与技术选型验证后，将在此补充 Quick Start、开发指南和贡献流程。
+## Stack
 
-如需讨论首批支持的 CLI、目标用户场景或技术选型，可通过 GitHub Issues 提交建议。请勿在 Issue、PR 或仓库文件中提交 API Key、访问令牌或其他敏感信息。
+Vite, React, TypeScript, Tailwind CSS, React Router, Lucide React and Radix Dialog. The UI is organized by feature; sample fixtures live under `src/mocks` and shared primitives under `src/components/ui.tsx`.
+
+## Scope and safety
+
+This version is a visual and interaction prototype only. Form changes are held in React state and are not persisted. Provider credentials remain in browser memory and are never sent. Engine, indexing, monitoring, extension installation and update actions do not access the operating system or external services.
