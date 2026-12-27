@@ -17,6 +17,13 @@
 - `npm run desktop:build` — **NOT_RUN**: this PR does not change the desktop runtime or bundle configuration.
 - Full CI — **NOT_RUN**: the PR adds the frontend workflow; GitHub Actions is the delivery check for the new workflow.
 
+## Failure and repair
+
+- The first supervised `desktop:dev` attempt exited with code `101` because five Tauri/Rust files inherited an invalid carriage-return-only final byte.
+- The files were normalized to standard LF endings.
+- `cargo check --manifest-path src-tauri/Cargo.toml` then passed.
+- A clean `desktop:dev` process reached the Tauri launch stage without the Cargo parse error.
+
 ## Scope evidence
 
 - Added only first-level architecture documentation, CI/template configuration, task evidence and generated-artifact ignore rules.
