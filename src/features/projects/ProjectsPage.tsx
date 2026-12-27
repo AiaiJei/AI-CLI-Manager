@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { projects as fixtures } from '../../mocks/data';
 import { Button, Dialog, Field, PageHeader, Panel, Plus, Status, TextInput } from '../../components/ui';
 import { useLanguage } from '../../i18n';
+import { Select } from '../../components/Select';
 
 type Project = (typeof fixtures)[number];
 
@@ -12,6 +13,8 @@ export function ProjectsPage() {
   const [editing, setEditing] = useState<Project | null>(null);
   const [name, setName] = useState('');
   const [path, setPath] = useState('');
+  const [defaultEngine, setDefaultEngine] = useState('OMP CLI');
+  const [defaultProfile, setDefaultProfile] = useState('Z.AI · glm-4.7');
 
   const create = () => {
     if (!name.trim() || !path.trim()) return;
@@ -36,8 +39,8 @@ export function ProjectsPage() {
     </Panel>
     <div className="two-column">
       <Panel title={t('Project defaults')} description={t('Applied only in this UI prototype')}><div className="settings-list">
-        <div><span>{t('Default engine')}</span><select aria-label={t('Default project engine')}><option>OMP CLI</option><option>Pi CLI ({t('Future')})</option></select></div>
-        <div><span>{t('Default model profile')}</span><select aria-label={t('Default model profile')}><option>Z.AI · glm-4.7</option><option>OpenAI · gpt-4.1</option></select></div>
+        <div><span>{t('Default engine')}</span><Select ariaLabel={t('Default project engine')} value={defaultEngine} options={[{ value: 'OMP CLI', label: 'OMP CLI' }, { value: 'Pi CLI', label: `Pi CLI (${t('Future')})` }]} onChange={setDefaultEngine}/></div>
+        <div><span>{t('Default model profile')}</span><Select ariaLabel={t('Default model profile')} value={defaultProfile} options={[{ value: 'Z.AI · glm-4.7', label: 'Z.AI · glm-4.7' }, { value: 'OpenAI · gpt-4.1', label: 'OpenAI · gpt-4.1' }]} onChange={setDefaultProfile}/></div>
         <div><span>{t('Environment variables')}</span><Button variant="ghost" onClick={() => alert(t('Project environment editor is a local-only prototype.'))}>{t('Manage')}</Button></div>
       </div></Panel>
       <Panel title={t('Project settings')} description={t('No directory is scanned or modified.')}><div className="settings-list">
