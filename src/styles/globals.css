@@ -1,3 +1,4 @@
+@import './tokens.css';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -21,6 +22,16 @@
   --danger: #d65d5d;
 }
 :root[data-theme="Light"] {
+  --app-bg: #f5f4f3;
+  --surface: #fffefd;
+  --surface-subtle: #f7f6f4;
+  --surface-selected: #e9edf1;
+  --surface-elevated: #ffffff;
+  --text-primary: #464842;
+  --text-secondary: #74766f;
+  --border-subtle: #d9d7d2;
+  --border-strong: #c7c4bd;
+  --accent-soft: #e5eef2;
   color: #2b3035;
   background: #f4f3f1;
   --background: #f4f3f1;
@@ -33,7 +44,7 @@
   --muted: #72777b;
   --accent: #397fc1;
   --success: #198754;
-  --danger: #c33f45;
+  --danger: #a65d55;
   scrollbar-color: #aeb8c5 #e4e9f0;
 }
 :root[data-theme="Light"] body { color: var(--foreground); background: var(--background); scrollbar-color: #aeb8c5 #e4e9f0; }
@@ -53,7 +64,7 @@
 :root[data-theme="Light"] .model-list { background: var(--surface); border-color: var(--border); }
 :root[data-theme="Light"] .provider-column { background: #f7f6f4; border-color: #dedcd7; }
 :root[data-theme="Light"] .provider-item { color: #3e4855; }
-:root[data-theme="Light"] .provider-item.selected { color: #303942; background: #e9edf1; border-color: #c7d0d9; }
+:root[data-theme="Light"] .provider-item.selected { color: var(--text-primary); background: var(--surface-selected); border-color: var(--border-strong); }
 :root[data-theme="Light"] .provider-logo { color: #3d4957; border-color: #c5ced9; }
 :root[data-theme="Light"] .add-provider,
 :root[data-theme="Light"] .nav-section-label { color: #697587; }
@@ -62,8 +73,8 @@
 :root[data-theme="Light"] .nav-item.active,
 :root[data-theme="Light"] .tabs .tab-active { color: #303942; background: #e5e9ed; }
 :root[data-theme="Light"] .nav-item { color: #35404c; }
-:root[data-theme="Light"] .nav-item:hover { color: #303942; background: #f0efed; }
-:root[data-theme="Light"] .nav-item.active { color: #29333d; background: #e5e9ed; font-weight: 650; }
+:root[data-theme="Light"] .nav-item:hover { color: var(--text-primary); background: var(--surface-subtle); }
+:root[data-theme="Light"] .nav-item.active { color: var(--text-primary); background: var(--surface-selected); font-weight: 650; }
 :root[data-theme="Light"] .nav-item.active:hover { color: #26313b; background: #dfe4e9; }
 :root[data-theme="Light"] .nav-item:focus-visible { outline-color: #397fc1; }
 :root[data-theme="Light"] .nav-section-label,
@@ -83,7 +94,7 @@
 :root[data-theme="Light"] .mapping-panel select { color: #2b3035; background: #fffefd; border-color: #d5d2cc; }
 :root[data-theme="Light"] .select-option { color: #303740; }
 :root[data-theme="Light"] .select-option:hover,
-:root[data-theme="Light"] .select-option.active { color: #29333d; background: #e9edf1; }
+:root[data-theme="Light"] .select-option.active { color: var(--text-primary); background: var(--surface-selected); }
 :root[data-theme="Light"] .button { color: #28313b; background: #e4e9f0; border-color: #cbd3de; }
 :root[data-theme="Light"] .button-ghost { color: #3f4a57; background: transparent; }
 :root[data-theme="Light"] .button-ghost:hover { color: #202a35; background: #e4eaf2; border-color: #cbd4df; }
@@ -119,10 +130,10 @@
 :root[data-theme="Light"] .window-actions button:last-child:hover:not(:disabled) { color: #8d2930; background: #f2d9dc; }
 :root[data-theme="Light"] .engine-switcher { border-color: #cbd5e1; background: #f8fafc; }
 :root[data-theme="Light"] .engine-switcher button:hover { color: #253342; background: #e5ebf3; }
-:root[data-theme="Light"] .engine-switcher button.engine-selected { color: #202b39; background: #dbe5f1; }
+:root[data-theme="Light"] .engine-switcher button.engine-selected { color: var(--text-primary); background: var(--surface-selected); }
 :root[data-theme="Light"] .engine-symbol { color: #586575; }
 :root[data-theme="Light"] .brand-mark { background: linear-gradient(145deg,#9daeff,#737cc4); }
-:root[data-theme="Light"] .provider-item:hover { background: #f0efed; }
+:root[data-theme="Light"] .provider-item:hover { background: var(--surface-subtle); }
 :root[data-theme="Light"] .provider-title { color: #687587; }
 :root[data-theme="Light"] .model-row { color: #303945; }
 :root[data-theme="Light"] .model-actions .icon-button:hover { color: #263544; background: #e5ebf2; border-color: #cbd5df; }
