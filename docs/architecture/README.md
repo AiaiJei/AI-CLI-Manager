@@ -41,7 +41,7 @@ Contains CI and contribution workflow configuration. CI must use the smallest ch
 
 ## Migration sequence
 
-1. Stabilize these top-level boundaries without moving existing feature code.
-2. Split temporary feature aggregates into `workspaces`, `engines`, `models`, `projects`, `extensions`, `knowledge`, `monitor` and `settings`.
+1. **Completed in PR #2:** stabilize the top-level boundaries without moving feature code.
+2. **Completed in this PR:** split temporary feature aggregates into `workspaces`, `engines`, `models`, `projects`, `extensions`, `knowledge`, `monitor` and `settings`.
 3. Add native Tauri modules only when a real integration contract exists.
 4. Add tests beside the first behavior that needs regression protection.
