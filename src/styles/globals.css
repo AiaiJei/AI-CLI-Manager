@@ -21,24 +21,26 @@
   --danger: #d65d5d;
 }
 :root[data-theme="Light"] {
-  color: #252628;
-  background: #f3f5f8;
-  --background: #f3f5f8;
-  --sidebar: #e9edf3;
-  --surface: #ffffff;
+  color: #252d38;
+  background: #eef1f5;
+  --background: #eef1f5;
+  --sidebar: #e4e9f0;
+  --surface: #f9fafc;
   --surface-hover: #edf1f6;
-  --surface-active: #dce4ef;
-  --border: #d5dce6;
-  --foreground: #252628;
-  --muted: #68717d;
+  --surface-active: #dbe3ee;
+  --border: #cbd4df;
+  --foreground: #252d38;
+  --muted: #667282;
   --accent: #397fc1;
   --success: #198754;
   --danger: #c33f45;
-  scrollbar-color: #aeb8c5 #e9edf3;
+  scrollbar-color: #aeb8c5 #e4e9f0;
 }
-:root[data-theme="Light"] body { color: var(--foreground); background: var(--background); scrollbar-color: #aeb8c5 #e9edf3; }
-:root[data-theme="Light"] *::-webkit-scrollbar-track { background: #e9edf3; }
-:root[data-theme="Light"] *::-webkit-scrollbar-thumb { border-color: #e9edf3; background: #aeb8c5; }
+:root[data-theme="Light"] body { color: var(--foreground); background: var(--background); scrollbar-color: #aeb8c5 #e4e9f0; }
+:root[data-theme="Light"] .main-content,
+:root[data-theme="Light"] .sidebar { scrollbar-color: #9da9b8 #e4e9f0; }
+:root[data-theme="Light"] *::-webkit-scrollbar-track { background: #e4e9f0; }
+:root[data-theme="Light"] *::-webkit-scrollbar-thumb { border-color: #e4e9f0; background: #9da9b8; }
 :root[data-theme="Light"] *::-webkit-scrollbar-thumb:hover { background: #8e9aa9; }
 :root[data-theme="Light"] *::-webkit-scrollbar-corner { background: #e9edf3; }
 :root[data-theme="Light"] .topbar,
@@ -49,6 +51,12 @@
 :root[data-theme="Light"] .metric-panel,
 :root[data-theme="Light"] .provider-detail,
 :root[data-theme="Light"] .model-list { background: var(--surface); border-color: var(--border); }
+:root[data-theme="Light"] .provider-column { background: #f1f4f8; border-color: #d1d9e3; }
+:root[data-theme="Light"] .provider-item { color: #3e4855; }
+:root[data-theme="Light"] .provider-item.selected { background: #e5ebf3; border-color: #79a7cf; }
+:root[data-theme="Light"] .provider-logo { color: #3d4957; border-color: #c5ced9; }
+:root[data-theme="Light"] .add-provider,
+:root[data-theme="Light"] .nav-section-label { color: #697587; }
 :root[data-theme="Light"] .engine-switcher button { color: #47515d; }
 :root[data-theme="Light"] .engine-switcher button.engine-selected,
 :root[data-theme="Light"] .nav-item.active,
