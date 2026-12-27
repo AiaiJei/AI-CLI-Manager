@@ -114,6 +114,32 @@
 :root[data-theme="Light"] .status-green { color: #145c3a; background: #d9f0e3; }
 :root[data-theme="Light"] .status-blue { color: #185077; background: #dcecf9; }
 :root[data-theme="Light"] .status-amber { color: #6c5012; background: #f3e8c8; }
+:root[data-theme="Light"] .window-actions button { color: #586575; background: transparent; }
+:root[data-theme="Light"] .window-actions button:hover:not(:disabled) { color: #273443; background: #d5dee9; }
+:root[data-theme="Light"] .window-actions button:last-child:hover:not(:disabled) { color: #8d2930; background: #f2d9dc; }
+:root[data-theme="Light"] .engine-switcher { border-color: #cbd5e1; background: #f8fafc; }
+:root[data-theme="Light"] .engine-switcher button:hover { color: #253342; background: #e5ebf3; }
+:root[data-theme="Light"] .engine-switcher button.engine-selected { color: #202b39; background: #dbe5f1; }
+:root[data-theme="Light"] .engine-symbol { color: #586575; }
+:root[data-theme="Light"] .brand-mark { background: linear-gradient(145deg,#9daeff,#737cc4); }
+:root[data-theme="Light"] .provider-item:hover { background: #edf2f7; }
+:root[data-theme="Light"] .provider-title { color: #687587; }
+:root[data-theme="Light"] .model-row { color: #303945; }
+:root[data-theme="Light"] .model-actions .icon-button:hover { color: #263544; background: #e5ebf2; border-color: #cbd5df; }
+:root[data-theme="Light"] .add-model-row { background: #f9fafc; }
+:root[data-theme="Light"] .add-model-row .button { color: #5362a0; }
+:root[data-theme="Light"] .progress-line { background: #d9e0e8; }
+:root[data-theme="Light"] .index-stats strong,
+:root[data-theme="Light"] .metric-panel strong { color: var(--foreground); }
+:root[data-theme="Light"] .metric-panel span,
+:root[data-theme="Light"] .metric-panel small { color: #687587; }
+:root[data-theme="Light"] .execution-list > div,
+:root[data-theme="Light"] .log-row { border-color: #dbe2ea; }
+:root[data-theme="Light"] .log-row > span:last-child { color: #4d5a68; }
+:root[data-theme="Light"] .level-info { color: #3275a8; }
+:root[data-theme="Light"] .level-warn { color: #9a6b14; }
+:root[data-theme="Light"] .level-error { color: #b43b42; }
+:root[data-theme="Light"] code { color: #536171; }
 * { box-sizing: border-box; }
 html { scrollbar-width: thin; scrollbar-color: #4b4d50 #18191b; }
 body { margin: 0; min-width: 360px; min-height: 100vh; overflow: hidden; scrollbar-width: thin; scrollbar-color: #4b4d50 #18191b; }
