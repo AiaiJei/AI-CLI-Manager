@@ -1,7 +1,9 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 export type Language = 'zh' | 'en';
+export type Theme = 'Light' | 'System' | 'Dark';
 type LanguageContextValue = { language: Language; setLanguage: (language: Language) => void; t: (text: string) => string };
+type ThemeContextValue = { theme: Theme; setTheme: (theme: Theme) => void };
 
 const zh: Record<string, string> = {
   'Workspace': '工作区', 'Development': '开发配置', 'Capabilities': '扩展能力', 'System': '系统',
@@ -38,16 +40,33 @@ const extraZh: Record<string, string> = {
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
+const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>('zh');
+  const [theme, setTheme] = useState<Theme>('Light');
+  useEffect(() => {
+    const applyTheme = (mode: Theme) => { const resolved = mode === 'System' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'Dark' : 'Light') : mode; document.documentElement.dataset.theme = resolved; document.body.dataset.theme = resolved; };
+    applyTheme(theme);
+    if (theme !== 'System') return;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const update = () => applyTheme('System');
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, [theme]);
   useEffect(() => { document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en'; }, [language]);
   const value = useMemo<LanguageContextValue>(() => ({
     language,
     setLanguage,
     t: text => language === 'zh' ? zh[text] ?? extraZh[text] ?? text : text,
   }), [language]);
-  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
+  return <ThemeContext.Provider value={{ theme, setTheme }}><LanguageContext.Provider value={value}>{children}</LanguageContext.Provider></ThemeContext.Provider>;
+}
+
+export function useTheme() {
+  const value = useContext(ThemeContext);
+  if (!value) throw new Error('useTheme must be used inside LanguageProvider');
+  return value;
 }
 
 export function useLanguage() {
