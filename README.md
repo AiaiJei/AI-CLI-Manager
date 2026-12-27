@@ -43,7 +43,7 @@ The Windows NSIS installer is written under `src-tauri/target/release/bundle/nsi
 
 ## Stack
 
-Vite, React, TypeScript, Tailwind CSS, React Router, Lucide React and Radix Dialog. The UI is organized by feature; sample fixtures live under `src/mocks` and shared primitives under `src/components/ui.tsx`.
+Vite, React, TypeScript, Tailwind CSS, React Router, Lucide React and Radix Dialog. The UI is organized by feature; sample fixtures live under `src/mocks` and shared primitives under `src/components/ui.tsx`. The interface starts in Simplified Chinese by default and the Settings page can switch the current session to English. Language preference is session-only in this frontend prototype and is not persisted between launches.
 
 ## Scope and safety
 
