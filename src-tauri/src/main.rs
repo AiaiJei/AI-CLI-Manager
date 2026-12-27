@@ -2,4 +2,4 @@
 
 fn main() {
     ai_cli_manager_desktop_lib::run();
-}
+}
