@@ -62,6 +62,10 @@
 :root[data-theme="Light"] .nav-item.active,
 :root[data-theme="Light"] .tabs .tab-active { color: #202632; background: #dce4ef; }
 :root[data-theme="Light"] .nav-item { color: #35404c; }
+:root[data-theme="Light"] .nav-item:hover { color: #25313f; background: #dce5f0; }
+:root[data-theme="Light"] .nav-item.active { color: #202b39; background: #d2deec; font-weight: 650; }
+:root[data-theme="Light"] .nav-item.active:hover { color: #182331; background: #c8d7e8; }
+:root[data-theme="Light"] .nav-item:focus-visible { outline-color: #397fc1; }
 :root[data-theme="Light"] .nav-section-label,
 :root[data-theme="Light"] .muted,
 :root[data-theme="Light"] .field-hint { color: #68717d; }
@@ -81,8 +85,23 @@
 :root[data-theme="Light"] .select-option:hover,
 :root[data-theme="Light"] .select-option.active { color: #202632; background: #e8edf4; }
 :root[data-theme="Light"] .button { color: #28313b; background: #e4e9f0; border-color: #cbd3de; }
-:root[data-theme="Light"] .button-ghost { background: transparent; }
+:root[data-theme="Light"] .button-ghost { color: #3f4a57; background: transparent; }
+:root[data-theme="Light"] .button-ghost:hover { color: #202a35; background: #e4eaf2; border-color: #cbd4df; }
 :root[data-theme="Light"] .icon-button { color: #4c5662; }
+:root[data-theme="Light"] .inventory-item { color: #34404d; }
+:root[data-theme="Light"] .inventory-item:hover, :root[data-theme="Light"] .inventory-item.selected { color: #243142; background: #e5ebf3; border-color: #c4cfdd; }
+:root[data-theme="Light"] .search-input { color: #596675; background: #f8f9fb; border-color: #cbd4df; }
+:root[data-theme="Light"] .search-input input { color: #252d38; }
+:root[data-theme="Light"] .search-input input::placeholder { color: #747f8c; }
+:root[data-theme="Light"] .toggle { background: #cbd3dd; border-color: #aeb8c5; }
+:root[data-theme="Light"] .toggle span { background: #fff; }
+:root[data-theme="Light"] .toggle.on { background: #9071df; border-color: #8062ce; }
+:root[data-theme="Light"] .provider-dot { background: #a4adba; }
+:root[data-theme="Light"] .provider-dot.active { background: #398acb; }
+:root[data-theme="Light"] .default-tag { color: #51416e; background: #ebe4f7; }
+:root[data-theme="Light"] .tabs button { color: #4b5663; }
+:root[data-theme="Light"] .tabs button:hover { background: #e5eaf1; }
+:root[data-theme="Light"] .status-area { color: #34404d; border-color: var(--border); }
 :root[data-theme="Light"] .data-row,
 :root[data-theme="Light"] .model-row,
 :root[data-theme="Light"] .settings-list > div,
