@@ -11,15 +11,23 @@ export const initialProviders: Provider[] = [
   { name: 'Custom Provider', enabled: false, url: '', key: '', models: [] },
 ];
 
-export const navItems = [
-  { label: 'Workspaces', path: '/workspaces', icon: 'folder' },
-  { label: 'Engines', path: '/engines', icon: 'cpu' },
-  { label: 'Models', path: '/models', icon: 'box' },
-  { label: 'Projects', path: '/projects', icon: 'folder-open' },
-  { label: 'Extensions', path: '/extensions', icon: 'blocks' },
-  { label: 'Index & Knowledge', path: '/knowledge', icon: 'database' },
-  { label: 'Monitor', path: '/monitor', icon: 'activity' },
-  { label: 'Settings', path: '/settings', icon: 'settings' },
+export const navSections = [
+  { label: 'Workspace', items: [
+    { label: 'Workspaces', path: '/workspaces', icon: 'folder' },
+    { label: 'Projects', path: '/projects', icon: 'folder-open' },
+  ] },
+  { label: 'Development', items: [
+    { label: 'Engines', path: '/engines', icon: 'cpu' },
+    { label: 'Models', path: '/models', icon: 'box' },
+  ] },
+  { label: 'Capabilities', items: [
+    { label: 'Extensions', path: '/extensions', icon: 'blocks' },
+    { label: 'Index & Knowledge', path: '/knowledge', icon: 'database' },
+  ] },
+  { label: 'System', items: [
+    { label: 'Monitor', path: '/monitor', icon: 'activity' },
+    { label: 'Settings', path: '/settings', icon: 'settings' },
+  ] },
 ] as const;
 
 export const engines = ['OMP CLI', 'Pi CLI', 'Claude Code', 'Gemini CLI', 'Codex'];
