@@ -21,16 +21,16 @@
   --danger: #d65d5d;
 }
 :root[data-theme="Light"] {
-  color: #252d38;
-  background: #eef1f5;
-  --background: #eef1f5;
-  --sidebar: #e4e9f0;
-  --surface: #f9fafc;
-  --surface-hover: #edf1f6;
-  --surface-active: #dbe3ee;
-  --border: #cbd4df;
-  --foreground: #252d38;
-  --muted: #667282;
+  color: #2b3035;
+  background: #f4f3f1;
+  --background: #f4f3f1;
+  --sidebar: #ebeae8;
+  --surface: #fffefd;
+  --surface-hover: #f6f5f3;
+  --surface-active: #ebe9e5;
+  --border: #d9d7d2;
+  --foreground: #2b3035;
+  --muted: #72777b;
   --accent: #397fc1;
   --success: #198754;
   --danger: #c33f45;
@@ -51,7 +51,7 @@
 :root[data-theme="Light"] .metric-panel,
 :root[data-theme="Light"] .provider-detail,
 :root[data-theme="Light"] .model-list { background: var(--surface); border-color: var(--border); }
-:root[data-theme="Light"] .provider-column { background: #f1f4f8; border-color: #d1d9e3; }
+:root[data-theme="Light"] .provider-column { background: #f7f6f4; border-color: #dedcd7; }
 :root[data-theme="Light"] .provider-item { color: #3e4855; }
 :root[data-theme="Light"] .provider-item.selected { background: #e5ebf3; border-color: #79a7cf; }
 :root[data-theme="Light"] .provider-logo { color: #3d4957; border-color: #c5ced9; }
@@ -80,7 +80,7 @@
 :root[data-theme="Light"] .text-input,
 :root[data-theme="Light"] .select-trigger,
 :root[data-theme="Light"] .select-menu,
-:root[data-theme="Light"] .mapping-panel select { color: #252628; background: #fff; border-color: #cbd3de; }
+:root[data-theme="Light"] .mapping-panel select { color: #2b3035; background: #fffefd; border-color: #d5d2cc; }
 :root[data-theme="Light"] .select-option { color: #303740; }
 :root[data-theme="Light"] .select-option:hover,
 :root[data-theme="Light"] .select-option.active { color: #202632; background: #e8edf4; }
@@ -108,9 +108,9 @@
 :root[data-theme="Light"] .panel-heading,
 :root[data-theme="Light"] .table-head { border-color: var(--border); }
 :root[data-theme="Light"] .table-head,
-:root[data-theme="Light"] .status-area { background: #f1f4f8; }
+:root[data-theme="Light"] .status-area { background: #f7f6f4; }
 :root[data-theme="Light"] .status { color: #384553; background: #e5eaf1; }
-:root[data-theme="Light"] .dialog-content { color: var(--foreground); background: #fff; border-color: var(--border); }
+:root[data-theme="Light"] .dialog-content { color: var(--foreground); background: #fffefd; border-color: var(--border); }
 :root[data-theme="Light"] .status-green { color: #145c3a; background: #d9f0e3; }
 :root[data-theme="Light"] .status-blue { color: #185077; background: #dcecf9; }
 :root[data-theme="Light"] .status-amber { color: #6c5012; background: #f3e8c8; }
