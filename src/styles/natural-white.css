@@ -1,0 +1,51 @@
+/* Final Light theme surface map. Keep this block last so component defaults cannot reintroduce dark/blue treatments. */
+:root[data-theme="Light"] {
+  --background: #f5f4f3;
+  --sidebar: #ececea;
+  --surface: #ffffff;
+  --surface-hover: #f0efed;
+  --surface-active: #e6e8e9;
+  --border: #d0cfcd;
+  --foreground: #5f5e58;
+  --muted: #74736d;
+  --accent: #4a6b7c;
+  --accent-soft: #e6eef2;
+}
+:root[data-theme="Light"] .app-shell,
+:root[data-theme="Light"] .main-content { background: var(--background); }
+:root[data-theme="Light"] .topbar { background: #f8f7f5; border-color: var(--border); }
+:root[data-theme="Light"] .sidebar { background: var(--sidebar); border-color: var(--border); }
+:root[data-theme="Light"] .panel,
+:root[data-theme="Light"] .models-layout,
+:root[data-theme="Light"] .metric-panel { background: var(--surface); border-color: var(--border); }
+:root[data-theme="Light"] .nav-item { color: #5f5e58; }
+:root[data-theme="Light"] .nav-item:hover,
+:root[data-theme="Light"] .nav-item.active,
+:root[data-theme="Light"] .nav-item.active:hover { color: #4c504f; background: var(--surface-active); }
+:root[data-theme="Light"] .engine-switcher { background: #ffffff; border-color: var(--border); }
+:root[data-theme="Light"] .engine-switcher button { color: #5f5e58; }
+:root[data-theme="Light"] .engine-switcher button:hover,
+:root[data-theme="Light"] .engine-switcher button.engine-selected { color: #4c504f; background: var(--surface-active); }
+:root[data-theme="Light"] .provider-column,
+:root[data-theme="Light"] .table-head,
+:root[data-theme="Light"] .status-area { background: #f0efed; border-color: var(--border); }
+:root[data-theme="Light"] .provider-item { color: #5f5e58; }
+:root[data-theme="Light"] .provider-item:hover,
+:root[data-theme="Light"] .provider-item.selected { color: #4c504f; background: var(--surface-active); border-color: #c4c6c5; }
+:root[data-theme="Light"] .text-input,
+:root[data-theme="Light"] .select-trigger,
+:root[data-theme="Light"] .select-menu { color: #5f5e58; background: #fffefd; border-color: var(--border); }
+:root[data-theme="Light"] .button { color: #4c504f; background: #f0efed; border-color: var(--border); }
+:root[data-theme="Light"] .button:hover,
+:root[data-theme="Light"] .icon-button:hover,
+:root[data-theme="Light"] .model-actions .icon-button:hover { color: #414746; background: var(--surface-active); border-color: #c4c6c5; }
+:root[data-theme="Light"] .toggle.on { background: var(--accent); border-color: var(--accent); }
+:root[data-theme="Light"] .status-area .status-green { background: #e8f0e9; color: #507055; }
+:root[data-theme="Light"] .select-option:hover,
+:root[data-theme="Light"] .select-option.active { color: #4c504f; background: var(--surface-active); }
+:root[data-theme="Light"] .model-list,
+:root[data-theme="Light"] .model-row { border-color: var(--border); }
+:root[data-theme="Light"] .window-actions button { color: #74736d; }
+:root[data-theme="Light"] .window-actions button:hover:not(:disabled) { color: #4c504f; background: var(--surface-active); }
+:root[data-theme="Light"] *::-webkit-scrollbar-track { background: #ececea; }
+:root[data-theme="Light"] *::-webkit-scrollbar-thumb { background: #b8b8b3; border-color: #ececea; }
