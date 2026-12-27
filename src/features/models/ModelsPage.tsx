@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { initialProviders, type Provider } from '../../mocks/data';
 import { Button, ChevronDown, ChevronRight, Dialog, Eye, EyeOff, Field, IconButton, Link2, PageHeader, Plus, SlidersHorizontal, Star, Status, TextInput, Toggle, Trash2 } from '../../components/ui';
 import { useLanguage } from '../../i18n';
+import { Select } from '../../components/Select';
 
 export function ModelsPage() {
   const { t } = useLanguage();
@@ -9,6 +10,7 @@ export function ModelsPage() {
   const [selected, setSelected] = useState('Z.AI');
   const [showKey, setShowKey] = useState(false);
   const [mappingOpen, setMappingOpen] = useState(false);
+  const [modelMappings, setModelMappings] = useState<Record<string, Record<string, string>>>({});
   const [newModel, setNewModel] = useState('');
   const [paramsFor, setParamsFor] = useState<string | null>(null);
   const provider = providers.find(item => item.name === selected) ?? providers[0];
@@ -26,7 +28,7 @@ export function ModelsPage() {
         <div className="models-heading"><h3>{t('Models')} <span className="count-label">{modelCount}</span></h3></div><div className="model-list">{provider.models.map(model => <div className="model-row" key={model.id}><span className="model-name">{model.name}</span>{model.isDefault && <span className="default-tag">{t('★ Default')}</span>}<div className="model-actions"><IconButton label={`${t('Set')} ${model.name} ${t('as default')}`} onClick={() => updateModel(model.id, { isDefault: true })}><Star size={17}/></IconButton><IconButton label={`${t('Edit')} ${model.name} ${t('parameters')}`} onClick={() => setParamsFor(model.name)}><SlidersHorizontal size={18}/></IconButton><IconButton label={`${t('Manage mapping for')} ${model.name}`} onClick={() => setMappingOpen(true)}><Link2 size={18}/></IconButton><IconButton label={`${t('Remove')} ${model.name}`} onClick={() => { if (window.confirm(`${t('Remove')} ${model.name} ${t('from this local demo?')}`)) update({ models: provider.models.filter(item => item.id !== model.id) }); }}><Trash2 size={18}/></IconButton></div></div>)}
           {provider.models.length === 0 && <div className="empty-row">{t('No models configured for this provider.')}</div>}
           <div className="add-model-row"><TextInput aria-label={t('New model identifier')} placeholder={t('Model identifier')} value={newModel} onChange={event => setNewModel(event.target.value)} onKeyDown={event => { if (event.key === 'Enter') addModel(); }}/><Button variant="ghost" onClick={addModel}><Plus size={17}/>{t('Add Model')}</Button></div></div>
-        <button className="disclosure" aria-expanded={mappingOpen} onClick={() => setMappingOpen(!mappingOpen)}>{mappingOpen ? <ChevronDown size={17}/> : <ChevronRight size={17}/>}<span>{t('Models Mapping')}</span><span className="muted disclosure-hint">{t('Map provider models to engine roles')}</span></button>{mappingOpen && <div className="mapping-panel">{['Default', 'Fast', 'Reasoning'].map((role, i) => <div key={role}><span>{t(role)}</span><select aria-label={`${t(role)} ${t('model mapping')}`} defaultValue={provider.models[Math.min(i, Math.max(modelCount - 1, 0))]?.name ?? ''}>{provider.models.map(model => <option key={model.id}>{model.name}</option>)}</select></div>)}</div>}
+        <button className="disclosure" aria-expanded={mappingOpen} onClick={() => setMappingOpen(!mappingOpen)}>{mappingOpen ? <ChevronDown size={17}/> : <ChevronRight size={17}/>}<span>{t('Models Mapping')}</span><span className="muted disclosure-hint">{t('Map provider models to engine roles')}</span></button>{mappingOpen && <div className="mapping-panel">{['Default', 'Fast', 'Reasoning'].map((role, i) => <div key={role}><span>{t(role)}</span><Select ariaLabel={`${t(role)} ${t('model mapping')}`} value={modelMappings[provider.name]?.[role] ?? provider.models[Math.min(i, Math.max(modelCount - 1, 0))]?.name ?? ''} options={provider.models.map(model => ({ value: model.name, label: model.name }))} onChange={value => setModelMappings(current => ({ ...current, [provider.name]: { ...current[provider.name], [role]: value } }))}/></div>)}</div>}
       </section>
     </div><div className="prototype-note"><span className="demo-dot"/>{t('Local prototype state only. Settings and credentials are not saved or transmitted.')}</div>
     <Dialog title={t('Model parameters')} description={`${paramsFor ?? ''} · ${t('demo configuration')}`} open={paramsFor !== null} onOpenChange={open => !open && setParamsFor(null)} footer={<Button onClick={() => setParamsFor(null)}>{t('Done')}</Button>}><div className="dialog-fields"><Field label={t('Context window')}><TextInput defaultValue="128000" inputMode="numeric"/></Field><Field label={t('Temperature')}><TextInput defaultValue="0.7" inputMode="decimal"/></Field><Field label={t('Maximum output tokens')}><TextInput defaultValue="8192" inputMode="numeric"/></Field></div></Dialog>
