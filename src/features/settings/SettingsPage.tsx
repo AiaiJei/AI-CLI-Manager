@@ -19,7 +19,7 @@ export function SettingsPage() {
   const [theme, setTheme] = useState('Light');
   useEffect(() => {
     const root = document.documentElement;
-    const apply = (mode: string) => { root.dataset.theme = mode === 'System' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'Dark' : 'Light') : mode; };
+    const apply = (mode: string) => { root.dataset.theme = mode === 'System' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'Dark' : 'Light') : mode; document.body.dataset.theme = root.dataset.theme; };
     apply(theme);
     if (theme !== 'System') return;
     const media = window.matchMedia('(prefers-color-scheme: dark)');
