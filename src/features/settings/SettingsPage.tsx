@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { Button, PageHeader, Panel, Toggle } from '../../components/ui';
+import { useLanguage } from '../../i18n';
 
 const groups = [
-  { name: 'General', rows: [['Language', 'English'], ['Launch on startup', 'toggle'], ['Minimize to tray', 'toggle']] },
-  { name: 'Appearance', rows: [['Theme', 'Dark'], ['Compact density', 'toggle']] },
+  { name: 'General', rows: [['Language', 'language'], ['Launch on startup', 'toggle'], ['Minimize to tray', 'toggle']] },
+  { name: 'Appearance', rows: [['Theme', 'theme'], ['Compact density', 'toggle']] },
   { name: 'Storage', rows: [['Data directory', '~/.ai-cli-manager'], ['Clear local cache', 'action']] },
   { name: 'Security & permissions', rows: [['Credential storage', 'OS credential store'], ['Confirm sensitive actions', 'toggle']] },
   { name: 'Notifications', rows: [['Task completion', 'toggle'], ['Error notifications', 'toggle']] },
@@ -12,6 +13,8 @@ const groups = [
 ];
 
 export function SettingsPage() {
-  const [advanced, setAdvanced] = useState(false); const [values, setValues] = useState<Record<string, boolean>>({ 'Launch on startup': false, 'Minimize to tray': true, 'Compact density': false, 'Confirm sensitive actions': true, 'Task completion': true, 'Error notifications': true, 'Debug logging': false });
-  return <><PageHeader title="Settings" description="Configure application preferences. Changes are temporary and remain in this browser session."/><div className="settings-toolbar"><span>Basic preferences</span><Toggle checked={advanced} onChange={setAdvanced} label="Show advanced settings"/><span className="muted">Show advanced</span></div><div className="settings-page">{groups.filter(group => advanced || group.name !== 'Advanced').map(group => <Panel title={group.name} key={group.name}><div className="settings-list">{group.rows.map(([name, value]) => <div key={name}><span>{name}</span>{value === 'toggle' ? <Toggle checked={values[name] ?? false} onChange={checked => setValues(current => ({ ...current, [name]: checked }))} label={name}/> : value === 'action' ? <Button variant="ghost" onClick={() => alert(`${name} is disabled in this frontend-only prototype.`)}>{name}</Button> : name === 'Theme' ? <select className="select-control" aria-label="Theme" defaultValue="Dark"><option>Dark</option><option>System</option><option>Light</option></select> : name === 'Language' ? <select className="select-control" aria-label="Language" defaultValue="English"><option>English</option><option>简体中文</option></select> : <span className="muted">{value}</span>}</div>)}</div></Panel>)}</div><p className="prototype-note"><span className="demo-dot"/>Prototype only. Settings are not written to disk and credentials are not stored.</p></>;
+  const { language, setLanguage, t } = useLanguage();
+  const [advanced, setAdvanced] = useState(false);
+  const [values, setValues] = useState<Record<string, boolean>>({ 'Launch on startup': false, 'Minimize to tray': true, 'Compact density': false, 'Confirm sensitive actions': true, 'Task completion': true, 'Error notifications': true, 'Debug logging': false });
+  return <><PageHeader title={t('Settings')} description={t('Configure application preferences. Changes are temporary and remain in this browser session.')}/><div className="settings-toolbar"><span>{t('Basic preferences')}</span><Toggle checked={advanced} onChange={setAdvanced} label={t('Show advanced settings')}/><span className="muted">{t('Show advanced')}</span></div><div className="settings-page">{groups.filter(group => advanced || group.name !== 'Advanced').map(group => <Panel title={t(group.name)} key={group.name}><div className="settings-list">{group.rows.map(([name, value]) => <div key={name}><span>{t(name)}</span>{value === 'toggle' ? <Toggle checked={values[name] ?? false} onChange={checked => setValues(current => ({ ...current, [name]: checked }))} label={t(name)}/> : value === 'language' ? <select className="select-control" aria-label={t('Language')} value={language} onChange={event => setLanguage(event.target.value as 'zh' | 'en')}><option value="zh">中文</option><option value="en">English</option></select> : value === 'theme' ? <select className="select-control" aria-label={t('Theme')} defaultValue="Dark"><option value="Dark">{t('Dark')}</option><option value="System">{t('System')}</option><option value="Light">{t('Light')}</option></select> : value === 'action' ? <Button variant="ghost" onClick={() => alert(t(`${name} is disabled in this frontend-only prototype.`))}>{t(name)}</Button> : <span className="muted">{t(value)}</span>}</div>)}</div></Panel>)}</div><p className="prototype-note"><span className="demo-dot"/>{t('Prototype only. Settings are not written to disk and credentials are not stored.')}</p></>;
 }

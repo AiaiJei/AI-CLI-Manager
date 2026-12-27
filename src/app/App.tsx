@@ -8,9 +8,10 @@ import { ExtensionsPage } from '../features/extensions/ExtensionsPage';
 import { KnowledgePage } from '../features/knowledge/KnowledgePage';
 import { MonitorPage } from '../features/monitor/MonitorPage';
 import { SettingsPage } from '../features/settings/SettingsPage';
+import { LanguageProvider } from '../i18n';
 
 export function App() {
-  return <BrowserRouter><Routes><Route element={<AppShell/>}>
+  return <LanguageProvider><BrowserRouter><Routes><Route element={<AppShell/>}>
     <Route path="/" element={<Navigate to="/models" replace/>}/>
     <Route path="/workspaces" element={<WorkspacesPage/>}/>
     <Route path="/engines" element={<EnginesPage/>}/>
@@ -21,5 +22,5 @@ export function App() {
     <Route path="/monitor" element={<MonitorPage/>}/>
     <Route path="/settings" element={<SettingsPage/>}/>
     <Route path="*" element={<Navigate to="/models" replace/>}/>
-  </Route></Routes></BrowserRouter>;
+  </Route></Routes></BrowserRouter></LanguageProvider>;
 }
