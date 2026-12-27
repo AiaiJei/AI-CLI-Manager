@@ -44,7 +44,11 @@ const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>('zh');
-  const [theme, setTheme] = useState<Theme>('Light');
+  const [theme, setTheme] = useState<Theme>(() => {
+    const storedTheme = window.localStorage.getItem('theme');
+    return storedTheme === 'Light' || storedTheme === 'System' || storedTheme === 'Dark' ? storedTheme : 'Light';
+  });
+  useEffect(() => { window.localStorage.setItem('theme', theme); }, [theme]);
   useEffect(() => {
     const applyTheme = (mode: Theme) => { const resolved = mode === 'System' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'Dark' : 'Light') : mode; document.documentElement.dataset.theme = resolved; document.body.dataset.theme = resolved; };
     applyTheme(theme);
