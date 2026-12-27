@@ -1,0 +1,25 @@
+name: Bug report
+
+description: Report a reproducible problem in the desktop or frontend prototype.
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Which page, route or desktop build is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: List the smallest reproducible steps.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Include logs, screenshots or exact check commands. Do not include credentials.
+    validations:
+      required: true
