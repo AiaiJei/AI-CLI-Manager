@@ -6,22 +6,29 @@ A frontend-only desktop management prototype for external AI coding CLIs. This i
 
 - Node.js 20.19+ or 22.12+
 - npm 10+
+- Rust stable with the MSVC target and Microsoft C++ Build Tools (Windows)
+- Microsoft Edge WebView2 Runtime (already included with supported Windows 10/11 installs)
 
-## Quick start
+## Quick start — Desktop
 
 ```bash
 npm install
-npm run dev
+npm run desktop:dev
 ```
 
-Open the local URL printed by Vite (normally `http://127.0.0.1:5173`).
+This opens the frameless Tauri desktop window and starts Vite for hot reload. The app uses a custom draggable titlebar and native window controls, a fixed sidebar, and a global 85% UI scale. The UI remains a frontend-only prototype: it does not invoke CLI processes, make API requests, or access project files.
 
 ## Scripts
 
 ```bash
-npm run build    # TypeScript check and production Vite build
-npm run preview  # Preview the production build locally
+npm run dev           # Browser-only Vite development server
+npm run build         # TypeScript check and production Vite build
+npm run desktop:dev   # Run the Tauri desktop app with Vite hot reload
+npm run desktop:build # Build the Windows desktop app and NSIS installer
+npm run preview       # Preview the web build locally
 ```
+
+The Windows NSIS installer is written under `src-tauri/target/release/bundle/nsis/`.
 
 ## Prototype pages
 
