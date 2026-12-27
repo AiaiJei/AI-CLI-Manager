@@ -20,6 +20,81 @@
   --success: #39b978;
   --danger: #d65d5d;
 }
+:root[data-theme="Light"] {
+  color: #252d38;
+  background: #eef1f5;
+  --background: #eef1f5;
+  --sidebar: #e4e9f0;
+  --surface: #f9fafc;
+  --surface-hover: #edf1f6;
+  --surface-active: #dbe3ee;
+  --border: #cbd4df;
+  --foreground: #252d38;
+  --muted: #667282;
+  --accent: #397fc1;
+  --success: #198754;
+  --danger: #c33f45;
+  scrollbar-color: #aeb8c5 #e4e9f0;
+}
+:root[data-theme="Light"] body { color: var(--foreground); background: var(--background); scrollbar-color: #aeb8c5 #e4e9f0; }
+:root[data-theme="Light"] .main-content,
+:root[data-theme="Light"] .sidebar { scrollbar-color: #9da9b8 #e4e9f0; }
+:root[data-theme="Light"] *::-webkit-scrollbar-track { background: #e4e9f0; }
+:root[data-theme="Light"] *::-webkit-scrollbar-thumb { border-color: #e4e9f0; background: #9da9b8; }
+:root[data-theme="Light"] *::-webkit-scrollbar-thumb:hover { background: #8e9aa9; }
+:root[data-theme="Light"] *::-webkit-scrollbar-corner { background: #e9edf3; }
+:root[data-theme="Light"] .topbar,
+:root[data-theme="Light"] .sidebar { background: var(--sidebar); border-color: var(--border); }
+:root[data-theme="Light"] .brand-mark { color: #202632; }
+:root[data-theme="Light"] .engine-switcher,
+:root[data-theme="Light"] .panel,
+:root[data-theme="Light"] .metric-panel,
+:root[data-theme="Light"] .provider-detail,
+:root[data-theme="Light"] .model-list { background: var(--surface); border-color: var(--border); }
+:root[data-theme="Light"] .provider-column { background: #f1f4f8; border-color: #d1d9e3; }
+:root[data-theme="Light"] .provider-item { color: #3e4855; }
+:root[data-theme="Light"] .provider-item.selected { background: #e5ebf3; border-color: #79a7cf; }
+:root[data-theme="Light"] .provider-logo { color: #3d4957; border-color: #c5ced9; }
+:root[data-theme="Light"] .add-provider,
+:root[data-theme="Light"] .nav-section-label { color: #697587; }
+:root[data-theme="Light"] .engine-switcher button { color: #47515d; }
+:root[data-theme="Light"] .engine-switcher button.engine-selected,
+:root[data-theme="Light"] .nav-item.active,
+:root[data-theme="Light"] .tabs .tab-active { color: #202632; background: #dce4ef; }
+:root[data-theme="Light"] .nav-item { color: #35404c; }
+:root[data-theme="Light"] .nav-section-label,
+:root[data-theme="Light"] .muted,
+:root[data-theme="Light"] .field-hint { color: #68717d; }
+:root[data-theme="Light"] .field-label,
+:root[data-theme="Light"] .panel-heading h2,
+:root[data-theme="Light"] .panel-heading p,
+:root[data-theme="Light"] .page-header h1,
+:root[data-theme="Light"] .page-header p,
+:root[data-theme="Light"] .settings-list > div,
+:root[data-theme="Light"] .provider-title-row h2,
+:root[data-theme="Light"] .models-heading h3 { color: var(--foreground); }
+:root[data-theme="Light"] .text-input,
+:root[data-theme="Light"] .select-trigger,
+:root[data-theme="Light"] .select-menu,
+:root[data-theme="Light"] .mapping-panel select { color: #252628; background: #fff; border-color: #cbd3de; }
+:root[data-theme="Light"] .select-option { color: #303740; }
+:root[data-theme="Light"] .select-option:hover,
+:root[data-theme="Light"] .select-option.active { color: #202632; background: #e8edf4; }
+:root[data-theme="Light"] .button { color: #28313b; background: #e4e9f0; border-color: #cbd3de; }
+:root[data-theme="Light"] .button-ghost { background: transparent; }
+:root[data-theme="Light"] .icon-button { color: #4c5662; }
+:root[data-theme="Light"] .data-row,
+:root[data-theme="Light"] .model-row,
+:root[data-theme="Light"] .settings-list > div,
+:root[data-theme="Light"] .panel-heading,
+:root[data-theme="Light"] .table-head { border-color: var(--border); }
+:root[data-theme="Light"] .table-head,
+:root[data-theme="Light"] .status-area { background: #f1f4f8; }
+:root[data-theme="Light"] .status { color: #384553; background: #e5eaf1; }
+:root[data-theme="Light"] .dialog-content { color: var(--foreground); background: #fff; border-color: var(--border); }
+:root[data-theme="Light"] .status-green { color: #145c3a; background: #d9f0e3; }
+:root[data-theme="Light"] .status-blue { color: #185077; background: #dcecf9; }
+:root[data-theme="Light"] .status-amber { color: #6c5012; background: #f3e8c8; }
 * { box-sizing: border-box; }
 html { scrollbar-width: thin; scrollbar-color: #4b4d50 #18191b; }
 body { margin: 0; min-width: 360px; min-height: 100vh; overflow: hidden; scrollbar-width: thin; scrollbar-color: #4b4d50 #18191b; }
