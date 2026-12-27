@@ -1,0 +1,13 @@
+/* Semantic theme roles. Components should consume these roles instead of raw light-theme hex values. */
+:root {
+  --app-bg: var(--background);
+  --surface: var(--surface);
+  --surface-subtle: var(--surface-hover);
+  --surface-selected: var(--surface-active);
+  --surface-elevated: var(--surface);
+  --text-primary: var(--foreground);
+  --text-secondary: var(--muted);
+  --border-subtle: var(--border);
+  --border-strong: var(--border);
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
