@@ -16,7 +16,7 @@ npm install
 npm run desktop:dev
 ```
 
-This opens the frameless Tauri desktop window and starts Vite for hot reload. The app uses a custom draggable titlebar and native window controls, a fixed sidebar, and a global 85% UI scale. The UI remains a frontend-only prototype: it does not invoke CLI processes, make API requests, or access project files.
+This opens the frameless Tauri desktop window and starts Vite for hot reload. The app uses a custom draggable titlebar and native window controls, a fixed sidebar, a global 85% UI scale, and an adaptive initial window size based on the host monitor work area. The window remains resizable after launch. The UI remains a frontend-only prototype: it does not invoke CLI processes, make API requests, or access project files.
 
 ## Scripts
 
@@ -43,7 +43,7 @@ The Windows NSIS installer is written under `src-tauri/target/release/bundle/nsi
 
 ## Stack
 
-Vite, React, TypeScript, Tailwind CSS, React Router, Lucide React and Radix Dialog. The UI is organized by feature; sample fixtures live under `src/mocks` and shared primitives under `src/components/ui.tsx`.
+Vite, React, TypeScript, Tailwind CSS, React Router, Lucide React and Radix Dialog. The UI is organized by feature; sample fixtures live under `src/mocks` and shared primitives under `src/components/ui.tsx`. The interface starts in Simplified Chinese by default and the Settings page can switch the current session to English. Language preference is session-only in this frontend prototype and is not persisted between launches.
 
 ## Scope and safety
 

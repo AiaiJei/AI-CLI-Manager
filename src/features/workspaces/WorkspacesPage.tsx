@@ -1,0 +1,18 @@
+import { useState } from 'react';
+import { Button, Dialog, Field, PageHeader, Panel, Plus, TextInput } from '../../components/ui';
+import { useLanguage } from '../../i18n';
+import { Select } from '../../components/Select';
+
+const initial = [
+  { name: 'Personal', projects: 3, engine: 'OMP CLI', last: 'Today, 10:42 AM' },
+  { name: 'Client work', projects: 5, engine: 'OMP CLI', last: 'Yesterday' },
+  { name: 'Experiments', projects: 2, engine: 'Claude Code', last: 'Dec 18' },
+];
+
+export function WorkspacesPage() {
+  const { t } = useLanguage();
+  const [items, setItems] = useState(initial); const [name, setName] = useState(''); const [editing, setEditing] = useState<string | null>(null); const [editName, setEditName] = useState(''); const [editEngine, setEditEngine] = useState('OMP CLI');
+  const add = () => { const value = name.trim(); if (!value) return; setItems([...items, { name: value, projects: 0, engine: 'OMP CLI', last: 'Just now' }]); setName(''); };
+  const saveWorkspace = () => { if (!editing || !editName.trim()) return; setItems(items.map(item => item.name === editing ? { ...item, name: editName.trim(), engine: editEngine } : item)); setEditing(null); };
+  return <><PageHeader title={t('Workspaces')} description={t('Organize projects and choose default engine configurations.')} action={<Button onClick={() => document.getElementById('workspace-name')?.focus()}><Plus size={16}/>{t('New workspace')}</Button>}/><Panel title={t('Your workspaces')} description={t('Workspace settings are local demo data.')}><div className="table-head workspace-grid"><span>{t('Name')}</span><span>{t('Project count')}</span><span>{t('Default engine')}</span><span>{t('Last accessed')}</span><span/></div>{items.map(item => <div className="data-row workspace-grid" key={item.name}><div className="row-title"><span className="row-icon"><span className="outline-folder">▱</span></span><strong>{item.name}</strong></div><span>{item.projects} {t('projects')}</span><span>{item.engine}</span><span className="muted">{t(item.last)}</span><Button variant="ghost" onClick={() => { setEditing(item.name); setEditName(item.name); setEditEngine(item.engine); }}>{t('Configure')}</Button></div>)}<div className="inline-create"><Field label={t('Create workspace')}><TextInput id="workspace-name" placeholder={t('Workspace name')} value={name} onChange={e => setName(e.target.value)} onKeyDown={e => e.key === 'Enter' && add()}/></Field><Button onClick={add}><Plus size={16}/>{t('Create')}</Button></div></Panel><Dialog title={t('Configure workspace')} description={t('Changes stay in local prototype state.')} open={editing !== null} onOpenChange={open => !open && setEditing(null)} footer={<><Button variant="ghost" onClick={() => setEditing(null)}>{t('Cancel')}</Button><Button onClick={saveWorkspace} disabled={!editName.trim()}>{t('Save changes')}</Button></>}><div className="dialog-fields"><Field label={t('Workspace name')}><TextInput value={editName} onChange={event => setEditName(event.target.value)}/></Field><Field label={t('Default engine')}><Select ariaLabel={t('Default engine')} value={editEngine} options={['OMP CLI', 'Pi CLI', 'Claude Code'].map(engine => ({ value: engine, label: engine }))} onChange={setEditEngine}/></Field></div></Dialog><Panel title={t('Recent activity')} description={t('Recent workspace access (sample data).')}><div className="activity-list"><div><span className="activity-mark"/><span><strong>AI CLI Manager</strong><small>{t('Personal · opened in OMP CLI')}</small></span><time>{t('10:42 AM')}</time></div><div><span className="activity-mark"/><span><strong>Website Redesign</strong><small>{t('Client work · project configuration updated')}</small></span><time>{t('Yesterday')}</time></div></div></Panel></>;
+}
