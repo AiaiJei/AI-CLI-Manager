@@ -1,0 +1,10 @@
+{
+  "production": [
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

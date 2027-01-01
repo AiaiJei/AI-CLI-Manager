@@ -1,0 +1,60 @@
+{
+  "features": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "i18n": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ]
+}

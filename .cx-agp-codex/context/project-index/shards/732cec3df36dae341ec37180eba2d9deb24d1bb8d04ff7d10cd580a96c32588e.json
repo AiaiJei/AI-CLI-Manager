@@ -1,0 +1,10 @@
+{
+  "document.getelementbyid": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

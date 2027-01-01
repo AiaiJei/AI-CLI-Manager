@@ -1,0 +1,10 @@
+{
+  "native-module": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

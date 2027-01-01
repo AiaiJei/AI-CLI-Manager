@@ -1,0 +1,16 @@
+{
+  "desktop": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

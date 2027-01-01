@@ -1,0 +1,17 @@
+{
+  "react": [
+    {
+      "id": "app-router",
+      "fields": [
+        "aliases"
+      ]
+    },
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

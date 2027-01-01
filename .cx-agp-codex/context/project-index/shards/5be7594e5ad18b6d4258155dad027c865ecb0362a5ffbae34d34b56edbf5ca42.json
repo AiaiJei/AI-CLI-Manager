@@ -1,0 +1,18 @@
+{
+  "children": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "mcp": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

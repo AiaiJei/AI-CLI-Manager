@@ -1,0 +1,26 @@
+{
+  "build-check": {
+    "id": "build-check",
+    "kind": "verification",
+    "title": "Build verification",
+    "summary": "The npm build script runs TypeScript checking and creates the Vite production bundle.",
+    "aliases": [
+      "npm run build",
+      "Vite build",
+      "tsc"
+    ],
+    "tags": [
+      "build",
+      "verification"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "package.json",
+        "anchor": "\"build\": \"tsc --noEmit && vite build\",",
+        "line": 8,
+        "sha256": "1a9d6859e864ffa513b4d2daf0062af72352b0636cc6d6f39df127204d9499e2"
+      }
+    ]
+  }
+}

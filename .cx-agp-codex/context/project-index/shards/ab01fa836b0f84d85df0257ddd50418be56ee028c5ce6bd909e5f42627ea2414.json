@@ -1,0 +1,83 @@
+{
+  "and": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary",
+        "title"
+      ]
+    },
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

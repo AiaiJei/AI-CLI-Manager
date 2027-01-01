@@ -1,0 +1,18 @@
+{
+  "architecture-guide:outgoing:0000": [
+    {
+      "from": "architecture-guide",
+      "to": "tauri-window",
+      "kind": "documents-boundary",
+      "summary": "Architecture guidance places native integration behind the src-tauri boundary.",
+      "sources": [
+        {
+          "file": "docs/architecture/README.md",
+          "anchor": "### `src-tauri/`",
+          "line": 22,
+          "sha256": "80e4ed0b5258b6de8c556687ab7bb9b01e39e05af78ff23d2f9fb37ff2282424"
+        }
+      ]
+    }
+  ]
+}

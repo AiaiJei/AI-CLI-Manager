@@ -1,0 +1,10 @@
+{
+  "routing": [
+    {
+      "id": "app-router",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

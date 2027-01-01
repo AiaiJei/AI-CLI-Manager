@@ -1,0 +1,18 @@
+{
+  "language-provider:incoming:0000": [
+    {
+      "from": "app-router",
+      "to": "language-provider",
+      "kind": "wraps",
+      "summary": "LanguageProvider wraps the BrowserRouter and page routes.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "return <LanguageProvider><BrowserRouter><Routes><Route element={<AppShell/>}>",
+          "line": 14,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    }
+  ]
+}

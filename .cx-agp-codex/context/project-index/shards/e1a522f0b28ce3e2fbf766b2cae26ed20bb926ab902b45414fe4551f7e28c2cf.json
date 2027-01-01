@@ -1,0 +1,24 @@
+{
+  "creates": [
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "from": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

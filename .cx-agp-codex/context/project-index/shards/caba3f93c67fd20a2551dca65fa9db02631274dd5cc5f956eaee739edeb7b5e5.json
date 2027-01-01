@@ -1,0 +1,26 @@
+{
+  "bar": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "mounts": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "routing": [
+    {
+      "id": "app-router",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

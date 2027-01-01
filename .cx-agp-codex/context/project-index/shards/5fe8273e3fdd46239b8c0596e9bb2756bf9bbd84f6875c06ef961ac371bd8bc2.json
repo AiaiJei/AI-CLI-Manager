@@ -1,0 +1,10 @@
+{
+  "renders": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

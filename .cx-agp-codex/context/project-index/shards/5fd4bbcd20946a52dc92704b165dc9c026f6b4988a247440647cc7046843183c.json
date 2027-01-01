@@ -1,0 +1,32 @@
+{
+  "app": [
+    {
+      "id": "app-router",
+      "fields": [
+        "aliases",
+        "id",
+        "source"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "id"
+      ]
+    },
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "option": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

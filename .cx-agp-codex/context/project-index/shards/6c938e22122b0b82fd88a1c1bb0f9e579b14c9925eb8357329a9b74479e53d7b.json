@@ -1,0 +1,10 @@
+{
+  "reactdom.createroot": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

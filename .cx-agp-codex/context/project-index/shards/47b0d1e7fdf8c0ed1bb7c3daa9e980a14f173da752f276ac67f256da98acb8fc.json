@@ -1,0 +1,11 @@
+{
+  "tauri-window": {
+    "incoming": [
+      {
+        "page": "tauri-window:incoming:0000",
+        "shard": "7a1696c34042b5801cf7e0a8346e37ab15897d184525a814c5f78bae7d6ebd09"
+      }
+    ],
+    "outgoing": []
+  }
+}

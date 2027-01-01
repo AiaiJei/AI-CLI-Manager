@@ -1,0 +1,13 @@
+{
+  "monitor": [
+    {
+      "id": "monitor-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "title"
+      ]
+    }
+  ]
+}

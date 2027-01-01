@@ -1,0 +1,52 @@
+{
+  "feature": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

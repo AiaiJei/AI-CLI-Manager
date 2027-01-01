@@ -1,0 +1,10 @@
+{
+  "create": [
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

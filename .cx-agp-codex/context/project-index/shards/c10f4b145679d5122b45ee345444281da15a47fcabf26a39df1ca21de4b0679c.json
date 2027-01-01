@@ -1,0 +1,10 @@
+{
+  "add": [
+    {
+      "id": "projects-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

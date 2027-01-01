@@ -1,0 +1,16 @@
+{
+  "top": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

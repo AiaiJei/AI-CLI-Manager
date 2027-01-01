@@ -1,0 +1,25 @@
+{
+  "workspaces-page": {
+    "id": "workspaces-page",
+    "kind": "feature",
+    "title": "Workspaces page",
+    "summary": "Workspace list and local create interaction.",
+    "aliases": [
+      "/workspaces",
+      "WorkspacesPage"
+    ],
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/workspaces/WorkspacesPage.tsx",
+        "anchor": "export function WorkspacesPage() {",
+        "line": 12,
+        "sha256": "c6651f5f4c6f5b301af291257f46bc41b4ea5f0dad8cf5d0421f82eb9ede63e9"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "initial": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "run": [
+    {
+      "id": "build-check",
+      "fields": [
+        "aliases"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

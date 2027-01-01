@@ -1,0 +1,16 @@
+{
+  "app-shell": {
+    "incoming": [
+      {
+        "page": "app-shell:incoming:0000",
+        "shard": "2011c470bb504bd7f65c836bf3390c308025d2ba6b192dfe743cc461368cf5f3"
+      }
+    ],
+    "outgoing": [
+      {
+        "page": "app-shell:outgoing:0000",
+        "shard": "2011c470bb504bd7f65c836bf3390c308025d2ba6b192dfe743cc461368cf5f3"
+      }
+    ]
+  }
+}

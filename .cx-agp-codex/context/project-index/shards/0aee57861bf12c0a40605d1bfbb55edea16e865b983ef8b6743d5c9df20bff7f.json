@@ -1,0 +1,10 @@
+{
+  "english": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

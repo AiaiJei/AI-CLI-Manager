@@ -1,0 +1,18 @@
+{
+  "hooks": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "strictmode": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

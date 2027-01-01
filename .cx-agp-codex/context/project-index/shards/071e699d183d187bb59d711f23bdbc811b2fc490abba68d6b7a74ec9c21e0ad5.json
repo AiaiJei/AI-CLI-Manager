@@ -1,0 +1,24 @@
+{
+  "project": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "search": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

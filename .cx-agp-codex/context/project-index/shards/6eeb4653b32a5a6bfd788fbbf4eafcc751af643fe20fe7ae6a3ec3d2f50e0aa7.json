@@ -1,0 +1,16 @@
+{
+  "fn": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "adaptive": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "aliases",
+        "summary"
+      ]
+    }
+  ],
+  "state": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

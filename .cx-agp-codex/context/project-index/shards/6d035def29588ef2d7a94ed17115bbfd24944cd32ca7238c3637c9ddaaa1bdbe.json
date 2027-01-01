@@ -1,0 +1,16 @@
+{
+  "tauri": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "tags"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

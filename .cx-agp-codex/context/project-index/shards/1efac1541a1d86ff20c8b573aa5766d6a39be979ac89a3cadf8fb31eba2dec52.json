@@ -1,0 +1,10 @@
+{
+  "src/features/settings/SettingsPage.tsx": {
+    "sha256": "ab5d02738c6c0180214ab02cc96fa3bfd9ebcd2213fcdb0fd6fd8a384bbe3e00",
+    "count": 1
+  },
+  "src/layouts/AppShell.tsx": {
+    "sha256": "7b88b91ec8d806f6f9b2a63af482f127a5b67388de2caeb5718d0896b5888b8f",
+    "count": 2
+  }
+}

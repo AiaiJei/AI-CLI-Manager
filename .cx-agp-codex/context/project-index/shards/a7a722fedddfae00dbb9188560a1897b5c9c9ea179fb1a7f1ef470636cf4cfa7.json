@@ -1,0 +1,18 @@
+{
+  "level": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "pub": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "configuration": [
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "library": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

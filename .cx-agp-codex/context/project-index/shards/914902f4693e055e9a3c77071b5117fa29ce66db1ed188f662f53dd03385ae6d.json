@@ -1,0 +1,10 @@
+{
+  "browserrouter": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

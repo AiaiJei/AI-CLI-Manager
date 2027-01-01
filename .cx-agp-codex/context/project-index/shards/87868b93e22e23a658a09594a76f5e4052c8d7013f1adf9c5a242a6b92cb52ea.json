@@ -1,0 +1,26 @@
+{
+  "app-router": {
+    "id": "app-router",
+    "kind": "router",
+    "title": "Application routes",
+    "summary": "Defines the BrowserRouter tree, default redirects and the eight feature routes.",
+    "aliases": [
+      "App",
+      "routes",
+      "React Router"
+    ],
+    "tags": [
+      "frontend",
+      "routing"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/app/App.tsx",
+        "anchor": "export function App() {",
+        "line": 13,
+        "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+      }
+    ]
+  }
+}

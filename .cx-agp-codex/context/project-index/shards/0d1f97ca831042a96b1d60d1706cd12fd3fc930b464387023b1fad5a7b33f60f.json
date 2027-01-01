@@ -1,0 +1,16 @@
+{
+  "verification": [
+    {
+      "id": "build-check",
+      "fields": [
+        "tags"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

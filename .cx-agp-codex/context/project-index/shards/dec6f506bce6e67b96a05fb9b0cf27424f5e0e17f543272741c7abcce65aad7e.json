@@ -1,0 +1,10 @@
+{
+  "resource": [
+    {
+      "id": "monitor-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

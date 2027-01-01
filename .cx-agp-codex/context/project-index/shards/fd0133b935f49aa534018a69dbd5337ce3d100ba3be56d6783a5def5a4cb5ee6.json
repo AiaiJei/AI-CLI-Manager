@@ -1,0 +1,10 @@
+{
+  "layouts": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

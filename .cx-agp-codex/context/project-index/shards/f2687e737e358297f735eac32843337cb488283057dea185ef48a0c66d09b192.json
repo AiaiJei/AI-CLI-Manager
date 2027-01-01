@@ -1,0 +1,18 @@
+{
+  "tauri-entry:outgoing:0000": [
+    {
+      "from": "tauri-entry",
+      "to": "tauri-window",
+      "kind": "starts",
+      "summary": "The desktop binary calls the Tauri library run function.",
+      "sources": [
+        {
+          "file": "src-tauri/src/main.rs",
+          "anchor": "ai_cli_manager_desktop_lib::run();",
+          "line": 4,
+          "sha256": "95f311f27eab9bfd063dcbf086fb83e077b2334278cd050e353032d3597aec31"
+        }
+      ]
+    }
+  ]
+}

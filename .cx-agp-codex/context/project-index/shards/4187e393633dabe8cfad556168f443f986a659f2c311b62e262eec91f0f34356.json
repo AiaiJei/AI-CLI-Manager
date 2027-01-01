@@ -1,0 +1,18 @@
+{
+  "boundaries": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

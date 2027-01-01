@@ -1,0 +1,10 @@
+{
+  "lib.rs": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

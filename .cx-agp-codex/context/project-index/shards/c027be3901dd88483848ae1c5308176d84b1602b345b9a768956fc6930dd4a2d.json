@@ -1,0 +1,17 @@
+{
+  "guide": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "id"
+      ]
+    }
+  ]
+}

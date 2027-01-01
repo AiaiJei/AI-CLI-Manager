@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "aliases",
+        "source",
+        "tags"
+      ]
+    }
+  ]
+}

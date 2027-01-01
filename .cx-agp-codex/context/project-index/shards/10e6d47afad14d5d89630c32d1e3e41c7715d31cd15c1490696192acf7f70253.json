@@ -1,0 +1,11 @@
+{
+  "main": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

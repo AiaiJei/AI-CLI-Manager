@@ -1,0 +1,18 @@
+{
+  "script": [
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "workspace": [
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

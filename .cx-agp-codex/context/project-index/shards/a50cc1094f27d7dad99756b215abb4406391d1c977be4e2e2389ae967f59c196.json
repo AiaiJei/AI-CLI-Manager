@@ -1,0 +1,18 @@
+{
+  "does": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "typescript": [
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

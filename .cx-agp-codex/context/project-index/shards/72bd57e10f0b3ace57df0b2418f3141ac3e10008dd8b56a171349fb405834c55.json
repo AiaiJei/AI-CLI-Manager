@@ -1,0 +1,25 @@
+{
+  "models-page": {
+    "id": "models-page",
+    "kind": "feature",
+    "title": "Models page",
+    "summary": "Provider settings and local model configuration controls.",
+    "aliases": [
+      "/models",
+      "ModelsPage"
+    ],
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/models/ModelsPage.tsx",
+        "anchor": "export function ModelsPage() {",
+        "line": 7,
+        "sha256": "99c42f730b64518f901c8c5920621f39fc2c16c05a246442128d69a2e1d433d1"
+      }
+    ]
+  }
+}

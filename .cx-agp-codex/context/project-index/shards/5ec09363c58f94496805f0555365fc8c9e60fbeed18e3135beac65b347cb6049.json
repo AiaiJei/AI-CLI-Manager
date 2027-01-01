@@ -1,0 +1,11 @@
+{
+  "tsc": [
+    {
+      "id": "build-check",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

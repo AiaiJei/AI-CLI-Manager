@@ -1,0 +1,58 @@
+{
+  "the": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "projectspage": [
+    {
+      "id": "projects-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ],
+  "status": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

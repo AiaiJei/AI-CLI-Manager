@@ -1,0 +1,25 @@
+{
+  "settings-page": {
+    "id": "settings-page",
+    "kind": "feature",
+    "title": "Settings page",
+    "summary": "Appearance and session preference controls.",
+    "aliases": [
+      "/settings",
+      "SettingsPage"
+    ],
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/settings/SettingsPage.tsx",
+        "anchor": "export function SettingsPage() {",
+        "line": 16,
+        "sha256": "ab5d02738c6c0180214ab02cc96fa3bfd9ebcd2213fcdb0fd6fd8a384bbe3e00"
+      }
+    ]
+  }
+}

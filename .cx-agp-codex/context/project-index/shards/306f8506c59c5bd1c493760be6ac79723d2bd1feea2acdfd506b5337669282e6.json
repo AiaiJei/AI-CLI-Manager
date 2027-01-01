@@ -1,0 +1,17 @@
+{
+  "provider": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

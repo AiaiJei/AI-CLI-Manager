@@ -1,0 +1,26 @@
+{
+  "monitor-page": {
+    "id": "monitor-page",
+    "kind": "feature",
+    "title": "Monitor page",
+    "summary": "Displays mock resource summaries and sample logs.",
+    "aliases": [
+      "/monitor",
+      "MonitorPage"
+    ],
+    "tags": [
+      "demo",
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/monitor/MonitorPage.tsx",
+        "anchor": "export function MonitorPage() {",
+        "line": 12,
+        "sha256": "fe95f426cf96d14568d90b1bf8346ad10993a38be4b3c6f2a25d78e871a0a934"
+      }
+    ]
+  }
+}

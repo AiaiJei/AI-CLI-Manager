@@ -1,0 +1,10 @@
+{
+  "process": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

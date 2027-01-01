@@ -1,0 +1,18 @@
+{
+  "migration": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "route": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

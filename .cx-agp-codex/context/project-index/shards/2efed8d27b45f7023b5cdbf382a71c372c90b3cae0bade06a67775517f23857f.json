@@ -1,0 +1,25 @@
+{
+  "architecture-guide": {
+    "id": "architecture-guide",
+    "kind": "documentation",
+    "title": "Architecture guide",
+    "summary": "Documents frontend and native boundaries, tests layout and migration sequence.",
+    "aliases": [
+      "architecture",
+      "docs/architecture"
+    ],
+    "tags": [
+      "architecture",
+      "docs"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "docs/architecture/README.md",
+        "anchor": "# Top-level Architecture",
+        "line": 1,
+        "sha256": "80e4ed0b5258b6de8c556687ab7bb9b01e39e05af78ff23d2f9fb37ff2282424"
+      }
+    ]
+  }
+}

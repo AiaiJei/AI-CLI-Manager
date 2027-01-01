@@ -1,0 +1,11 @@
+{
+  "shell": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "id",
+        "title"
+      ]
+    }
+  ]
+}

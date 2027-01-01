@@ -1,0 +1,16 @@
+{
+  "documentation": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

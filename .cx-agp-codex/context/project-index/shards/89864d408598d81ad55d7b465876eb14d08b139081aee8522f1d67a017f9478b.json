@@ -1,0 +1,19 @@
+{
+  "app.tsx": [
+    {
+      "id": "app-router",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "router": [
+    {
+      "id": "app-router",
+      "fields": [
+        "aliases",
+        "id"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "inventory": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "vite": [
+    {
+      "id": "build-check",
+      "fields": [
+        "aliases",
+        "source",
+        "summary"
+      ]
+    }
+  ]
+}

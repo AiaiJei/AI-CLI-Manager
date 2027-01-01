@@ -1,0 +1,18 @@
+{
+  "interaction": [
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "noemit": [
+    {
+      "id": "build-check",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

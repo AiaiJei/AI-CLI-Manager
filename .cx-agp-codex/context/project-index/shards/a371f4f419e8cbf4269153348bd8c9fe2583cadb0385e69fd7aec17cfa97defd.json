@@ -1,0 +1,11 @@
+{
+  "main.tsx": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

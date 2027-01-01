@@ -1,0 +1,18 @@
+{
+  "react.strictmode": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "reactnode": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "build": [
+    {
+      "id": "build-check",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "summary",
+        "tags",
+        "title"
+      ]
+    }
+  ],
+  "window": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "aliases",
+        "id",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

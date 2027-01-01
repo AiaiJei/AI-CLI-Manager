@@ -1,0 +1,27 @@
+{
+  "bootstrap": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ],
+  "extensionspage": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ],
+  "read": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

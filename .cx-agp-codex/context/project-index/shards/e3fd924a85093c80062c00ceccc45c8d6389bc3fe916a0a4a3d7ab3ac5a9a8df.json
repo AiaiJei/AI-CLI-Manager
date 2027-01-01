@@ -1,0 +1,70 @@
+{
+  "function": [
+    {
+      "id": "app-router",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "engines-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "language-provider",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

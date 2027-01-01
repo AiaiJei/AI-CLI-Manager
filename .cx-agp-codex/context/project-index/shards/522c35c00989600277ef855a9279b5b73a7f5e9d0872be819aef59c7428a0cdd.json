@@ -1,0 +1,11 @@
+{
+  "appshell": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

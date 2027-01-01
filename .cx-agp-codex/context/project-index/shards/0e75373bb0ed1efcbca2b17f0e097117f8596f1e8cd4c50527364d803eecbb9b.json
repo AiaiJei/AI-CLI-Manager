@@ -1,0 +1,28 @@
+{
+  "entry": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "id",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "id",
+        "summary",
+        "title"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

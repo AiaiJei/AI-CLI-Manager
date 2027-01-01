@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "id": "projects-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

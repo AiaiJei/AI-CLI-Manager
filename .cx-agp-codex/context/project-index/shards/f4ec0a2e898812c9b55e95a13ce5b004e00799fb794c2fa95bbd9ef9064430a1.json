@@ -1,0 +1,10 @@
+{
+  "setup": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "title"
+      ]
+    }
+  ]
+}

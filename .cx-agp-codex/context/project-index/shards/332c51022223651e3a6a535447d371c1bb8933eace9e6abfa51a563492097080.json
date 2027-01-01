@@ -1,0 +1,27 @@
+{
+  "configures": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "enginespage": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ],
+  "i18n.tsx": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

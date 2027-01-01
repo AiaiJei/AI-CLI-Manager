@@ -1,0 +1,10 @@
+{
+  "verification": [
+    {
+      "id": "build-check",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

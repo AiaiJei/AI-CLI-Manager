@@ -1,0 +1,11 @@
+{
+  "architecture-guide": {
+    "incoming": [],
+    "outgoing": [
+      {
+        "page": "architecture-guide:outgoing:0000",
+        "shard": "e03c0a8180173220ceab63f4360f6dcdea80fe1b3dcdd0c6c2883b4408b7c1e5"
+      }
+    ]
+  }
+}

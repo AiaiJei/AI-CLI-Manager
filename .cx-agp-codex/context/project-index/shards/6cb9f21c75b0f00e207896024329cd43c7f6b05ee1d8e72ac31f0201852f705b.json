@@ -1,0 +1,12 @@
+{
+  "test": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "aliases",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

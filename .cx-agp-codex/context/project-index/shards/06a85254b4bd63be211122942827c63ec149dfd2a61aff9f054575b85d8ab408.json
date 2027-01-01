@@ -1,0 +1,11 @@
+{
+  "knowledgepage": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

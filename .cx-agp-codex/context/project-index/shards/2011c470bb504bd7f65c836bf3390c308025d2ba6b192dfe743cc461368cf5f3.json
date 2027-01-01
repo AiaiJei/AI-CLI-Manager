@@ -1,0 +1,34 @@
+{
+  "app-shell:incoming:0000": [
+    {
+      "from": "app-router",
+      "to": "app-shell",
+      "kind": "uses-layout",
+      "summary": "All feature routes are nested under AppShell.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route element={<AppShell/>}>",
+          "line": 14,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    }
+  ],
+  "app-shell:outgoing:0000": [
+    {
+      "from": "app-shell",
+      "to": "engines-page",
+      "kind": "navigates-to",
+      "summary": "The sidebar status button navigates to /engines.",
+      "sources": [
+        {
+          "file": "src/layouts/AppShell.tsx",
+          "anchor": "navigate('/engines')",
+          "line": 21,
+          "sha256": "7b88b91ec8d806f6f9b2a63af482f127a5b67388de2caeb5718d0896b5888b8f"
+        }
+      ]
+    }
+  ]
+}

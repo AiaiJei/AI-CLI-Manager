@@ -1,0 +1,19 @@
+{
+  "npm": [
+    {
+      "id": "build-check",
+      "fields": [
+        "aliases",
+        "summary"
+      ]
+    }
+  ],
+  "under": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

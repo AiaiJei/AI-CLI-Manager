@@ -1,0 +1,27 @@
+{
+  "knowledge-page": {
+    "id": "knowledge-page",
+    "kind": "feature",
+    "title": "Index and Knowledge page",
+    "summary": "Displays sample index status and local knowledge search. The prototype does not read project files.",
+    "aliases": [
+      "/knowledge",
+      "KnowledgePage",
+      "index"
+    ],
+    "tags": [
+      "demo",
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/knowledge/KnowledgePage.tsx",
+        "anchor": "export function KnowledgePage() {",
+        "line": 11,
+        "sha256": "220312bdb1b1076c08b2e0a776470cab6a9df794be340cad078f4a7749a8381b"
+      }
+    ]
+  }
+}

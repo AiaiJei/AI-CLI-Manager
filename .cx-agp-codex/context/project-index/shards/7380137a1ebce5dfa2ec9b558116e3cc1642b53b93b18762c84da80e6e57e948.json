@@ -1,0 +1,10 @@
+{
+  "package.json": [
+    {
+      "id": "build-check",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

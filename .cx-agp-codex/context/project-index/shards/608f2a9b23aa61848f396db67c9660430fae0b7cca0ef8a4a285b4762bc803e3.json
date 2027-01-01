@@ -1,0 +1,19 @@
+{
+  "guidance": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "title"
+      ]
+    }
+  ],
+  "workspacespage": [
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

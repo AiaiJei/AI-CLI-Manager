@@ -1,0 +1,66 @@
+{
+  "page": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "engines-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "id",
+        "title"
+      ]
+    }
+  ]
+}

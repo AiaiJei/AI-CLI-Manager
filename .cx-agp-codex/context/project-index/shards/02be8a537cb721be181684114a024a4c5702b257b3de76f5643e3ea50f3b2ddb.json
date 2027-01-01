@@ -1,0 +1,10 @@
+{
+  "router": [
+    {
+      "id": "app-router",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

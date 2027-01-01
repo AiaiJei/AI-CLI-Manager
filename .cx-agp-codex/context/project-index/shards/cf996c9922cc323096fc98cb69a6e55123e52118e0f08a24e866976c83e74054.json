@@ -1,0 +1,22 @@
+{
+  "knowledge": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "summary",
+        "title"
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

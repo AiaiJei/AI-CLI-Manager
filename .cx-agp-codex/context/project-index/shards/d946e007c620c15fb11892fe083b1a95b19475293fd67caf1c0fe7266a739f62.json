@@ -1,0 +1,24 @@
+{
+  "session": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "switcher": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

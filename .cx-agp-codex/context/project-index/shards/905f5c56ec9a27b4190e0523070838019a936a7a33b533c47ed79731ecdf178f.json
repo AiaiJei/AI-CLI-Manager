@@ -1,0 +1,19 @@
+{
+  "languageprovider": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ],
+  "prototype": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

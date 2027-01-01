@@ -1,0 +1,18 @@
+{
+  "build-check:outgoing:0000": [
+    {
+      "from": "build-check",
+      "to": "tests-guide",
+      "kind": "verification-context",
+      "summary": "The build is configured while the V0 test directory has no automated runner.",
+      "sources": [
+        {
+          "file": "tests/README.md",
+          "anchor": "The current V0 prototype has no test runner configured;",
+          "line": 10,
+          "sha256": "dc715743bc1ff9a4681547f37488c4401d40ee0f2cbace280283a72670b06abe"
+        }
+      ]
+    }
+  ]
+}

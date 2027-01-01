@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "tags"
+      ]
+    }
+  ]
+}

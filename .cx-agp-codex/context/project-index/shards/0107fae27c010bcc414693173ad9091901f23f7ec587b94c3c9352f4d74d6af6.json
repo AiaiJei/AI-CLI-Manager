@@ -1,0 +1,25 @@
+{
+  "extensions-page": {
+    "id": "extensions-page",
+    "kind": "feature",
+    "title": "Extensions page",
+    "summary": "Skills, MCP Servers, Hooks and Extensions categories.",
+    "aliases": [
+      "/extensions",
+      "ExtensionsPage"
+    ],
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/extensions/ExtensionsPage.tsx",
+        "anchor": "export function ExtensionsPage() {",
+        "line": 10,
+        "sha256": "b711fed1ef5ffbdc75f17aa691d9bb1080598726fba0ea64964f721ba1671a8e"
+      }
+    ]
+  }
+}

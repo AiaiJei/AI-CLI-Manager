@@ -1,0 +1,159 @@
+{
+  "local": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "modelspage": [
+    {
+      "id": "models-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ],
+  "not": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "point": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "title"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary",
+        "title"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "projects-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "title"
+      ]
+    }
+  ],
+  "src": [
+    {
+      "id": "app-router",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "engines-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "extensions-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "language-provider",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "models-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "projects-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    },
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

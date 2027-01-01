@@ -1,0 +1,35 @@
+{
+  "engines": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "engines-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "title"
+      ]
+    }
+  ],
+  "has": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "main.rs": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

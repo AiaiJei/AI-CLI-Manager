@@ -1,0 +1,11 @@
+{
+  "knowledge-page": {
+    "incoming": [
+      {
+        "page": "knowledge-page:incoming:0000",
+        "shard": "2e29d355c7ab16b93099b6ead7a6edb9c5108c5af39a57a7e4a546163351061d"
+      }
+    ],
+    "outgoing": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "layout": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

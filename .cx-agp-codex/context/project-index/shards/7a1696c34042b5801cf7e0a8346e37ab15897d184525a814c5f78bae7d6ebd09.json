@@ -1,0 +1,32 @@
+{
+  "tauri-window:incoming:0000": [
+    {
+      "from": "architecture-guide",
+      "to": "tauri-window",
+      "kind": "documents-boundary",
+      "summary": "Architecture guidance places native integration behind the src-tauri boundary.",
+      "sources": [
+        {
+          "file": "docs/architecture/README.md",
+          "anchor": "### `src-tauri/`",
+          "line": 22,
+          "sha256": "80e4ed0b5258b6de8c556687ab7bb9b01e39e05af78ff23d2f9fb37ff2282424"
+        }
+      ]
+    },
+    {
+      "from": "tauri-entry",
+      "to": "tauri-window",
+      "kind": "starts",
+      "summary": "The desktop binary calls the Tauri library run function.",
+      "sources": [
+        {
+          "file": "src-tauri/src/main.rs",
+          "anchor": "ai_cli_manager_desktop_lib::run();",
+          "line": 4,
+          "sha256": "95f311f27eab9bfd063dcbf086fb83e077b2334278cd050e353032d3597aec31"
+        }
+      ]
+    }
+  ]
+}

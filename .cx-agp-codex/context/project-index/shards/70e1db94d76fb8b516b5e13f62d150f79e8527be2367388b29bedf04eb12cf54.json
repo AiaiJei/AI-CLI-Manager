@@ -1,0 +1,18 @@
+{
+  "workspaces-page:incoming:0000": [
+    {
+      "from": "app-router",
+      "to": "workspaces-page",
+      "kind": "routes-to",
+      "summary": "The /workspaces path renders WorkspacesPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/workspaces\" element={<WorkspacesPage/>}/>",
+          "line": 16,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    }
+  ]
+}

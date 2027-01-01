@@ -1,0 +1,16 @@
+{
+  "entrypoint": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "kind"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "kind"
+      ]
+    }
+  ]
+}

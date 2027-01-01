@@ -1,0 +1,10 @@
+{
+  "monitorpage.tsx": [
+    {
+      "id": "monitor-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

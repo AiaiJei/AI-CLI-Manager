@@ -1,0 +1,10 @@
+{
+  "build": [
+    {
+      "id": "build-check",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

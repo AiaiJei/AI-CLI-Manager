@@ -1,0 +1,11 @@
+{
+  "frontend-entry": {
+    "incoming": [],
+    "outgoing": [
+      {
+        "page": "frontend-entry:outgoing:0000",
+        "shard": "6dec582f806d879aa5eebcb17f2d6258c2633c8852a52ac75b657a8384e15204"
+      }
+    ]
+  }
+}

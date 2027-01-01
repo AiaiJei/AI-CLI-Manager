@@ -1,0 +1,18 @@
+{
+  "navigates": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "preference": [
+    {
+      "id": "settings-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

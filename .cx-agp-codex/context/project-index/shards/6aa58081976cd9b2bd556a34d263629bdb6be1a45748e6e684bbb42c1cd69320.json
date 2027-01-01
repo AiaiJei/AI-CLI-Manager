@@ -1,0 +1,12 @@
+{
+  "index": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "aliases",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

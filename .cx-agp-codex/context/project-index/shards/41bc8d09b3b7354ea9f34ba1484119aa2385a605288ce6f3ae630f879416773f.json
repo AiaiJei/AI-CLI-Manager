@@ -1,0 +1,30 @@
+{
+  "check": [
+    {
+      "id": "build-check",
+      "fields": [
+        "id"
+      ]
+    }
+  ],
+  "configured": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

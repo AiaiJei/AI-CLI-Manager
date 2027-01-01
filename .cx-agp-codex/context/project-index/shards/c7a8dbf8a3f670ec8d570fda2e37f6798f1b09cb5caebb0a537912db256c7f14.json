@@ -1,0 +1,25 @@
+{
+  "tauri-window": {
+    "id": "tauri-window",
+    "kind": "native-module",
+    "title": "Tauri window setup",
+    "summary": "Configures the adaptive initial desktop window size and starts the Tauri application.",
+    "aliases": [
+      "src-tauri lib",
+      "adaptive window"
+    ],
+    "tags": [
+      "native",
+      "tauri"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src-tauri/src/lib.rs",
+        "anchor": "pub fn run() {",
+        "line": 42,
+        "sha256": "60533cd00ee2271e0676b4e095e40682490d4f2087a029ea53a007d8983258f8"
+      }
+    ]
+  }
+}

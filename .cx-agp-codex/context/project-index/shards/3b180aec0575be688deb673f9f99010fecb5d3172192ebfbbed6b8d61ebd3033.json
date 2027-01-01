@@ -1,0 +1,22 @@
+{
+  "architecture": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "tags",
+        "title"
+      ]
+    }
+  ],
+  "defines": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

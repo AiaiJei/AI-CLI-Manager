@@ -1,0 +1,44 @@
+{
+  "application": [
+    {
+      "id": "app-router",
+      "fields": [
+        "title"
+      ]
+    },
+    {
+      "id": "app-shell",
+      "fields": [
+        "title"
+      ]
+    },
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "build-check",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "settingspage.tsx": [
+    {
+      "id": "settings-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

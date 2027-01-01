@@ -1,0 +1,16 @@
+{
+  "sample": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "monitor-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

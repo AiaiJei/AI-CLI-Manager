@@ -1,0 +1,10 @@
+{
+  "button": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

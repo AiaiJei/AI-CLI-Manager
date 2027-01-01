@@ -1,0 +1,10 @@
+{
+  "appshell.tsx": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

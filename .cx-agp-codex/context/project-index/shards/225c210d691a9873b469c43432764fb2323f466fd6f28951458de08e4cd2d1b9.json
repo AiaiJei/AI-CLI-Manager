@@ -1,0 +1,18 @@
+{
+  "lib": [
+    {
+      "id": "tauri-window",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ],
+  "outlet": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "appearance": [
+    {
+      "id": "settings-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

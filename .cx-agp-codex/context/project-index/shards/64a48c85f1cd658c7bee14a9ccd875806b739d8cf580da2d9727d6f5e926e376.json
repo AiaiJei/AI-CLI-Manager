@@ -1,0 +1,16 @@
+{
+  "tree": [
+    {
+      "id": "app-router",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

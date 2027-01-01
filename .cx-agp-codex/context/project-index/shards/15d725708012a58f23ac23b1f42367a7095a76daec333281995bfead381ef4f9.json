@@ -1,0 +1,11 @@
+{
+  "root": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source",
+        "summary"
+      ]
+    }
+  ]
+}

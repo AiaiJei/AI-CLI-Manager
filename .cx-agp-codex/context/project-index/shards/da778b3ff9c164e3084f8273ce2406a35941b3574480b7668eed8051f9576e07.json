@@ -1,0 +1,16 @@
+{
+  "readme.md": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "source"
+      ]
+    },
+    {
+      "id": "tests-guide",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

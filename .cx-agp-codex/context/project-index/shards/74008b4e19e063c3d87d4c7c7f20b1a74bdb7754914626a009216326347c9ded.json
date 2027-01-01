@@ -1,0 +1,10 @@
+{
+  "knowledgepage.tsx": [
+    {
+      "id": "knowledge-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

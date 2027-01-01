@@ -1,0 +1,10 @@
+{
+  "render": [
+    {
+      "id": "frontend-entry",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

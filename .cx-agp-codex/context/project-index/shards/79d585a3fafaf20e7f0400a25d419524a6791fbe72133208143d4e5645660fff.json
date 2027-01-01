@@ -1,0 +1,24 @@
+{
+  "native": [
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "summary",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "tags"
+      ]
+    }
+  ]
+}

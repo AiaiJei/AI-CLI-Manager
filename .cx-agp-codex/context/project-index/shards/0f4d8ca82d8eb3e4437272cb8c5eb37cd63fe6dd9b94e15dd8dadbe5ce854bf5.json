@@ -1,0 +1,25 @@
+{
+  "language-provider": {
+    "id": "language-provider",
+    "kind": "provider",
+    "title": "Language provider",
+    "summary": "Wraps the route tree with Simplified Chinese default language and an English session option.",
+    "aliases": [
+      "i18n",
+      "LanguageProvider"
+    ],
+    "tags": [
+      "frontend",
+      "state"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/i18n.tsx",
+        "anchor": "export function LanguageProvider({ children }: { children: ReactNode }) {",
+        "line": 45,
+        "sha256": "a6cc4c8968ad66d9f84ff328a1f29c7cc2c4f5259576c25b9c369c0884c7a12a"
+      }
+    ]
+  }
+}

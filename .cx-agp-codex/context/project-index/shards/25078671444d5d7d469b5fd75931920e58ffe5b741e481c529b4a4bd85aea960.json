@@ -1,0 +1,16 @@
+{
+  "app-router": {
+    "incoming": [
+      {
+        "page": "app-router:incoming:0000",
+        "shard": "7ae15297bcecbb0e3d0e1fcc38ae7e3e089df931da67b47f70ad5b98755d2946"
+      }
+    ],
+    "outgoing": [
+      {
+        "page": "app-router:outgoing:0000",
+        "shard": "7ae15297bcecbb0e3d0e1fcc38ae7e3e089df931da67b47f70ad5b98755d2946"
+      }
+    ]
+  }
+}

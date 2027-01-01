@@ -1,0 +1,28 @@
+{
+  "chinese": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "repository": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "app-router",
+      "fields": [
+        "aliases",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

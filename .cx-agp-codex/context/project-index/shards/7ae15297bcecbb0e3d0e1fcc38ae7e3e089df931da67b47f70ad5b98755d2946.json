@@ -1,0 +1,160 @@
+{
+  "app-router:incoming:0000": [
+    {
+      "from": "frontend-entry",
+      "to": "app-router",
+      "kind": "renders",
+      "summary": "The React root renders App inside StrictMode.",
+      "sources": [
+        {
+          "file": "src/main.tsx",
+          "anchor": "ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);",
+          "line": 6,
+          "sha256": "82c0393cf9cafb3caff855b21793170efca352fe837fb6943f5b4e09b2d03c78"
+        }
+      ]
+    }
+  ],
+  "app-router:outgoing:0000": [
+    {
+      "from": "app-router",
+      "to": "engines-page",
+      "kind": "routes-to",
+      "summary": "The /engines path renders EnginesPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/engines\" element={<EnginesPage/>}/>",
+          "line": 17,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "extensions-page",
+      "kind": "routes-to",
+      "summary": "The /extensions path renders ExtensionsPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/extensions\" element={<ExtensionsPage/>}/>",
+          "line": 20,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "knowledge-page",
+      "kind": "routes-to",
+      "summary": "The /knowledge path renders KnowledgePage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/knowledge\" element={<KnowledgePage/>}/>",
+          "line": 21,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "models-page",
+      "kind": "routes-to",
+      "summary": "The /models path renders ModelsPage and is the default route.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/models\" element={<ModelsPage/>}/>",
+          "line": 18,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "monitor-page",
+      "kind": "routes-to",
+      "summary": "The /monitor path renders MonitorPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/monitor\" element={<MonitorPage/>}/>",
+          "line": 22,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "projects-page",
+      "kind": "routes-to",
+      "summary": "The /projects path renders ProjectsPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/projects\" element={<ProjectsPage/>}/>",
+          "line": 19,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "settings-page",
+      "kind": "routes-to",
+      "summary": "The /settings path renders SettingsPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/settings\" element={<SettingsPage/>}/>",
+          "line": 23,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "workspaces-page",
+      "kind": "routes-to",
+      "summary": "The /workspaces path renders WorkspacesPage.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/workspaces\" element={<WorkspacesPage/>}/>",
+          "line": 16,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "app-shell",
+      "kind": "uses-layout",
+      "summary": "All feature routes are nested under AppShell.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route element={<AppShell/>}>",
+          "line": 14,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "language-provider",
+      "kind": "wraps",
+      "summary": "LanguageProvider wraps the BrowserRouter and page routes.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "return <LanguageProvider><BrowserRouter><Routes><Route element={<AppShell/>}>",
+          "line": 14,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    }
+  ]
+}

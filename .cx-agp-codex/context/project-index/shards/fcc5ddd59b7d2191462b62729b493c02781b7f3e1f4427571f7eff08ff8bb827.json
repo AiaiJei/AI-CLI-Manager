@@ -1,0 +1,11 @@
+{
+  "monitorpage": [
+    {
+      "id": "monitor-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

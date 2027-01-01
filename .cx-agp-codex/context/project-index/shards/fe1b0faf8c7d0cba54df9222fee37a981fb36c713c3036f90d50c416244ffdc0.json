@@ -1,0 +1,20 @@
+{
+  "enginespage.tsx": [
+    {
+      "id": "engines-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ],
+  "language": [
+    {
+      "id": "language-provider",
+      "fields": [
+        "id",
+        "summary",
+        "title"
+      ]
+    }
+  ]
+}

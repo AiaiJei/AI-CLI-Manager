@@ -1,0 +1,11 @@
+{
+  "settingspage": [
+    {
+      "id": "settings-page",
+      "fields": [
+        "aliases",
+        "source"
+      ]
+    }
+  ]
+}

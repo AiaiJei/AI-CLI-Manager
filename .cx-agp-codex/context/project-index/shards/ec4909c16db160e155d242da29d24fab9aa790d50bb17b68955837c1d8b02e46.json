@@ -1,0 +1,11 @@
+{
+  "tauri-entry": {
+    "incoming": [],
+    "outgoing": [
+      {
+        "page": "tauri-entry:outgoing:0000",
+        "shard": "f2687e737e358297f735eac32843337cb488283057dea185ef48a0c66d09b192"
+      }
+    ]
+  }
+}

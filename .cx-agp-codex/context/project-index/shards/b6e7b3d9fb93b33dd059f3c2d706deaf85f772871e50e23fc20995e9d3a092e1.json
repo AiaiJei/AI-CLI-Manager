@@ -1,0 +1,33 @@
+{
+  "nested": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "tauri": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "id": "tauri-window",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "summary",
+        "tags",
+        "title"
+      ]
+    }
+  ]
+}

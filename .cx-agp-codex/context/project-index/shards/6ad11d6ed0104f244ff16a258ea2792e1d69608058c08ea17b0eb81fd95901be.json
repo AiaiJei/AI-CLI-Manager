@@ -1,0 +1,25 @@
+{
+  "tests-guide": {
+    "id": "tests-guide",
+    "kind": "documentation",
+    "title": "Test guidance",
+    "summary": "Describes intended test layers. The V0 repository has no test runner configured.",
+    "aliases": [
+      "tests",
+      "test runner"
+    ],
+    "tags": [
+      "tests",
+      "verification"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "tests/README.md",
+        "anchor": "# Tests",
+        "line": 1,
+        "sha256": "dc715743bc1ff9a4681547f37488c4401d40ee0f2cbace280283a72670b06abe"
+      }
+    ]
+  }
+}

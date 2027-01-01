@@ -1,0 +1,13 @@
+{
+  "workspaces": [
+    {
+      "id": "workspaces-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "title"
+      ]
+    }
+  ]
+}

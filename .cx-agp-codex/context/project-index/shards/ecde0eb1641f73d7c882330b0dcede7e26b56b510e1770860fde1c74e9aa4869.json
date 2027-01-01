@@ -1,0 +1,25 @@
+{
+  "tauri-entry": {
+    "id": "tauri-entry",
+    "kind": "entrypoint",
+    "title": "Tauri native entry point",
+    "summary": "Starts the native library from the Windows desktop process entry point.",
+    "aliases": [
+      "src-tauri main",
+      "Rust main"
+    ],
+    "tags": [
+      "native",
+      "tauri"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src-tauri/src/main.rs",
+        "anchor": "fn main() {",
+        "line": 3,
+        "sha256": "95f311f27eab9bfd063dcbf086fb83e077b2334278cd050e353032d3597aec31"
+      }
+    ]
+  }
+}

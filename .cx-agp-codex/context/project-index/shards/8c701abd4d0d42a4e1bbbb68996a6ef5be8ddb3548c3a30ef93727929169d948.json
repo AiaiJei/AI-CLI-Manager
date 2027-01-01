@@ -1,0 +1,16 @@
+{
+  "engine": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "engines-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "app-shell": {
+    "id": "app-shell",
+    "kind": "layout",
+    "title": "Application shell",
+    "summary": "Renders the top bar, engine switcher, sidebar and nested page outlet. The status button navigates to Engines.",
+    "aliases": [
+      "AppShell",
+      "sidebar",
+      "layout"
+    ],
+    "tags": [
+      "frontend",
+      "layout"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/layouts/AppShell.tsx",
+        "anchor": "export function AppShell() {",
+        "line": 10,
+        "sha256": "7b88b91ec8d806f6f9b2a63af482f127a5b67388de2caeb5718d0896b5888b8f"
+      }
+    ]
+  }
+}

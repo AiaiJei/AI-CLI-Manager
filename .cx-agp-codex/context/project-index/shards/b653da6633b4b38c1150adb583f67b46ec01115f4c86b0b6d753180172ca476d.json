@@ -1,0 +1,11 @@
+{
+  "build-check": {
+    "incoming": [],
+    "outgoing": [
+      {
+        "page": "build-check:outgoing:0000",
+        "shard": "5216a5a19ce4d6a9be3e62c8ef231da67444af16770b5ac838c2b522895efa0f"
+      }
+    ]
+  }
+}

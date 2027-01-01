@@ -1,0 +1,18 @@
+{
+  "categories": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "extensionspage.tsx": [
+    {
+      "id": "extensions-page",
+      "fields": [
+        "source"
+      ]
+    }
+  ]
+}

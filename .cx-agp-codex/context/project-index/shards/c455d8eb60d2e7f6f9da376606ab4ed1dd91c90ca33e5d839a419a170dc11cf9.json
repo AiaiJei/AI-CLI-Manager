@@ -1,0 +1,17 @@
+{
+  "layout": [
+    {
+      "id": "app-shell",
+      "fields": [
+        "aliases",
+        "tags"
+      ]
+    },
+    {
+      "id": "architecture-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

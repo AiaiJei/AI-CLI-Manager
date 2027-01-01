@@ -1,0 +1,25 @@
+{
+  "projects-page": {
+    "id": "projects-page",
+    "kind": "feature",
+    "title": "Projects page",
+    "summary": "Project list and local add dialog.",
+    "aliases": [
+      "/projects",
+      "ProjectsPage"
+    ],
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "file": "src/features/projects/ProjectsPage.tsx",
+        "anchor": "export function ProjectsPage() {",
+        "line": 9,
+        "sha256": "73e0035fef5cf9055971b2e0ec98c19808fc214d1db68d1c85cd0e9e44c7011e"
+      }
+    ]
+  }
+}

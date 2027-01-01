@@ -1,0 +1,19 @@
+{
+  "runner": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "aliases",
+        "summary"
+      ]
+    }
+  ],
+  "rust": [
+    {
+      "id": "tauri-entry",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ]
+}

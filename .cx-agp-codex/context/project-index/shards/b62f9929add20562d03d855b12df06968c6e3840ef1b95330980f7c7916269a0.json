@@ -1,0 +1,18 @@
+{
+  "model": [
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    }
+  ],
+  "no": [
+    {
+      "id": "tests-guide",
+      "fields": [
+        "summary"
+      ]
+    }
+  ]
+}

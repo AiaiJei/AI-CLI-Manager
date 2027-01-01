@@ -1,0 +1,19 @@
+{
+  "settings": [
+    {
+      "id": "models-page",
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "settings-page",
+      "fields": [
+        "aliases",
+        "id",
+        "source",
+        "title"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "models-page:incoming:0000": [
+    {
+      "from": "app-router",
+      "to": "models-page",
+      "kind": "routes-to",
+      "summary": "The /models path renders ModelsPage and is the default route.",
+      "sources": [
+        {
+          "file": "src/app/App.tsx",
+          "anchor": "<Route path=\"/models\" element={<ModelsPage/>}/>",
+          "line": 18,
+          "sha256": "44592d4d1a377c2ff2eeea85ec59dda33da1b4d5e13c5e67c76fbfc74ac6b5b3"
+        }
+      ]
+    }
+  ]
+}
