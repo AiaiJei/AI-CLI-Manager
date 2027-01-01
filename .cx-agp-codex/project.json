@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "projectId": "navora",
+  "repositoryId": "79c52881-98a9-4cb7-b089-4ef495395738",
+  "initialGit": {
+    "branch": "V-V0-theme-session-state",
+    "head": "492e680683c9877609b41f37b30f0ed203b382d4"
+  }
+}
